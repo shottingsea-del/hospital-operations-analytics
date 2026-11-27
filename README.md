@@ -1,11 +1,11 @@
-
-# Hospital Operations & Resource Utilisation Analytics
+**Hospital Operations & Resource Utilisation Analytics**
 
 *A Python-based Healthcare Analytics & Decision Support Project*
 
-## Project Overview
+---
 
-Project Overview
+**🩺 PROJECT OVERVIEW**
+
 This project looks into hospital operational data to see how admission activity, length of stay, bed utilisation, and resource allocation play out over time.
 
 It brings together two complementary stages:
@@ -19,7 +19,7 @@ The synthetic and NHS datasets are analysed separately because they represent di
 
 ---
 
-## Project Objectives
+**🎯 PROJECT OBJECTIVES**
 
 - Develop a structured Python workflow for healthcare operational data.
 - Explore admission volumes, patient characteristics and length-of-stay patterns.
@@ -30,38 +30,36 @@ The synthetic and NHS datasets are analysed separately because they represent di
 
 ---
 
-## Project Structure
+**🗂️ PROJECT STRUCTURE**
 
-hospital-operations-analytics/
-│
-├── data/
-│   ├── synthetic_hospital_data.csv
-│   ├── archive/
-│   └── raw/
-│       └── kh03_overnight/
-│
-├── src/
-|   ├── archive/
-│   ├── generate_data.py
-│   ├── data_quality.py
-│   ├── eda.py
-│   ├── visualisation.py
-│   ├── model_validation.py
-│   ├── operational_insights.py
-│   ├── operational_dashboard.py
-│   ├── inspect_kh03.py
-│   └── kh03_occupancy_analysis.py
-│
-├── outputs/
-│   ├── figures/
-│   └── reports/
-│
-└── README.md
-```
+**Project directory**
 
-## Environment & How to Run
+- 📁 `data/`
+  - `synthetic_hospital_data.csv`
+  - 📁 `archive/`
+  - 📁 `raw/`
+    - 📁 `kh03_overnight/`
+- 📁 `src/`
+  - 📁 `archive/`
+  - `generate_data.py`
+  - `data_quality.py`
+  - `eda.py`
+  - `visualisation.py`
+  - `model_validation.py`
+  - `operational_insights.py`
+  - `operational_dashboard.py`
+  - `inspect_kh03.py`
+  - `kh03_occupancy_analysis.py`
+- 📁 `outputs/`
+  - 📁 `figures/`
+  - 📁 `reports/`
+- `README.md`
 
-### Requirements
+---
+
+**⚙️ ENVIRONMENT & HOW TO RUN**
+
+**🧰 Requirements**
 
 The project uses Python and the following libraries:
 
@@ -71,7 +69,7 @@ The project uses Python and the following libraries:
 
 Install the dependencies in your Python environment before running the scripts.
 
-### Workflow
+**🔄 Workflow**
 
 The project contains two separate analytical workflows.
 
@@ -104,9 +102,9 @@ Generated reports and figures are saved in the `outputs/` directory.
 
 ---
 
-## Analytical Workflow
+**🔎 ANALYTICAL WORKFLOW**
 
-### Stage 1 — Synthetic Hospital Data
+**🧫 Stage 1 — Synthetic Hospital Data**
 
 The initial stage uses simulated patient-level admission records to develop and demonstrate a healthcare analytics workflow.
 
@@ -122,7 +120,7 @@ The workflow includes:
 
 The synthetic dataset supports methodological exploration and workflow development. It does not represent actual hospital patients or real hospital operational performance.
 
-### Synthetic Data Versioning
+**🗃️ Synthetic Data Versioning**
 
 The initial synthetic dataset and its data generation script (V1) have been archived for reference and version comparison.
 
@@ -135,7 +133,7 @@ The current version builds upon the initial V1 workflow by introducing age-group
 
 Archived V1 files are retained in the `archive/` directories and are not used by the current analytical workflow.
 
-### Stage 2 — NHS England KH03 Data
+**🏥 Stage 2 — NHS England KH03 Data**
 
 The second stage applies the analytical workflow to publicly available NHS England bed availability and occupancy data.
 
@@ -152,9 +150,9 @@ The KH03 analysis is conducted at aggregate reporting level and is not combined 
 
 ---
 
-## Synthetic Data Model Development
+**🧪 SYNTHETIC DATA MODEL DEVELOPMENT**
 
-### Version 1 — Initial Model
+**1️⃣ Version 1 — Initial Model**
 
 The initial model generated synthetic hospital admission records using largely independent random processes.
 
@@ -164,7 +162,7 @@ This version supported basic exploratory data analysis, including admission volu
 
 **Limitation:** The model did not explicitly represent relationships between age, department and admission type.
 
-### Version 2 — Structured Simulation Model
+**2️⃣ Version 2 — Structured Simulation Model**
 
 Version 2 introduced three explicit simulation dependencies:
 
@@ -176,7 +174,7 @@ The purpose was to support more meaningful multidimensional analysis and examine
 
 **Methodological note:** These relationships are predefined simulation assumptions rather than empirically estimated clinical effects. The resulting patterns should not be interpreted as evidence of real-world relationships.
 
-### Future Development — Version 3
+**3️⃣ Future Development — Version 3**
 
 Planned improvements include:
 
@@ -187,9 +185,9 @@ Planned improvements include:
 
 ---
 
-## Data Sources
+**📚 DATA SOURCES**
 
-### NHS England — Bed Availability and Occupancy (KH03)
+**🏥 NHS England — Bed Availability and Occupancy (KH03)**
 
 NHS England publishes bed availability and occupancy statistics for NHS organisations in England.
 
@@ -203,7 +201,7 @@ This project uses the following overnight data files:
 
 The current sector-level occupancy analysis uses the Available Overnight and Occupied Overnight datasets. The occupied-by-specialty dataset is retained for potential further specialty-level analysis.
 
-### Data Interpretation
+**📝 Data Interpretation**
 
 KH03 bed numbers represent average beds over the relevant reporting period, derived from bed-day information. Therefore, bed values may be decimal rather than whole numbers.
 
@@ -217,9 +215,9 @@ Only records with matching organisation, sector and reporting date are used to c
 
 ---
 
-## Data Quality and Validation
+**🧹 DATA QUALITY AND VALIDATION**
 
-### Synthetic Data Validation
+**🧪 Synthetic Data Validation**
 
 The synthetic data validation stage assesses whether the generated dataset conforms to its predefined structure and simulation assumptions.
 
@@ -233,7 +231,7 @@ This includes checking:
 
 These checks validate the integrity and behaviour of the simulation, not the clinical validity of the simulated outcomes.
 
-### KH03 Data Quality Assessment
+**🔍 KH03 Data Quality Assessment**
 
 The KH03 data preparation process includes:
 
@@ -251,7 +249,7 @@ Records with zero available beds also had zero occupied beds. These 0/0 records 
 
 The cleaned dataset contains 26,251 valid occupancy records.
 
-### Occupancy Rates Above 100%
+**📈 Occupancy Rates Above 100%**
 
 Occupancy rates above 100% are retained and investigated rather than automatically removed or capped.
 
@@ -263,25 +261,17 @@ These records should not automatically be interpreted as evidence of a specific 
 
 ---
 
-## KH03 Analytical Methodology
+**📐 KH03 ANALYTICAL METHODOLOGY**
 
-### Weighted Occupancy Rate
+**📊 Weighted Occupancy Rate**
 
 Sector-level and overall occupancy are calculated using aggregated occupied and available beds:
-
-\[
-\text{Weighted Occupancy Rate}
-=
-\frac{\sum \text{Occupied Beds}}
-{\sum \text{Available Beds}}
-\times 100
-\]
 
 This approach weights each organisation's contribution according to its reported bed capacity.
 
 The unweighted mean of organisation-level occupancy rates is not used as the overall weighted occupancy rate.
 
-### Sector-Level Trend Analysis
+**📉 Sector-Level Trend Analysis**
 
 Occupancy trends are calculated by snapshot date and sector.
 
@@ -294,29 +284,17 @@ The analysis standardises sector labels before aggregation and compares:
 
 Sector-level results are interpreted in relation to their own service context and bed definitions.
 
-### Index Analysis
+**🔢 Index Analysis**
 
 To compare relative changes in bed numbers across sectors, the project calculates available-bed and occupied-bed indices.
 
 Each sector uses "2019 Q1 (31 March 2019) as its base period", with a base value of 100.
 
-\[
-\text{Index}_t
-=
-\frac{X_t}{X_0}
-\times 100
-\]
-
-Where:
-
-- \(X_t\) is the bed number in the current reporting period
-- \(X_0\) is the bed number in the base period
-
 An index of 100 indicates the same value as the base period. An index above 100 indicates an increase relative to the base period, while an index below 100 indicates a decrease.
 
 The index is a measure of relative change in bed numbers, not a bed occupancy rate.
 
-### General & Acute High-Occupancy Analysis
+**🏥 General & Acute High-Occupancy Analysis**
 
 The project identifies reporting periods where General & Acute occupancy exceeds 90%.
 
@@ -324,7 +302,7 @@ The 90% threshold is a project-defined analytical threshold used to identify per
 
 A `Run_ID` is used to identify consecutive reporting periods above the threshold. This allows the analysis to distinguish isolated high-occupancy quarters from sustained periods of high utilisation.
 
-### Endpoint Comparison: 2019 Q1 to 2024 Q2
+**↔️ Endpoint Comparison: 2019 Q1 to 2024 Q2**
 
 The sector-level summary compares the first and final reporting periods in the selected analysis window.
 
@@ -338,9 +316,9 @@ These are endpoint comparisons. They describe the net change between 2019 Q1 and
 
 ---
 
-## KH03 Key Findings
+**📊 KH03 KEY FINDINGS**
 
-### General & Acute
+**🏥 General & Acute**
 
 General & Acute occupancy was 91.22% in June 2024.
 
@@ -348,7 +326,7 @@ Across the 22 reporting periods from 2019 Q1 to 2024 Q2, occupancy exceeded 90% 
 
 This suggests recurrent periods of high bed utilisation and raises questions about the resilience of available capacity during fluctuations in demand.
 
-### COVID-Period Occupancy Change
+**🦠 COVID-Period Occupancy Change**
 
 General & Acute occupancy decreased from 88.37% in March 2020 to 63.12% in June 2020.
 
@@ -361,7 +339,7 @@ The observed occupancy decline coincided with a substantially larger reduction i
 
 This is a descriptive comparison and should not be interpreted as establishing a causal effect of COVID-19.
 
-### Sector Differences
+**🔀 Sector Differences**
 
 In June 2024, the reported sector-level occupancy rates were:
 
@@ -374,7 +352,7 @@ In June 2024, the reported sector-level occupancy rates were:
 
 The differences indicate variation in bed utilisation across sectors. However, occupancy rates alone do not establish whether capacity is excessive, insufficient or appropriately aligned with service demand.
 
-### Capacity and Occupied-Bed Changes
+**🛏️ Capacity and Occupied-Bed Changes**
 
 Between 2019 Q1 and 2024 Q2:
 
@@ -387,11 +365,11 @@ These figures represent changes between the selected start and end dates. They d
 
 ---
 
-## Management Insights and Implications
+**💡 MANAGEMENT INSIGHTS AND IMPLICATIONS**
 
 The following management implications are developed from the descriptive KH03 findings. They should be treated as questions for further operational assessment rather than definitive recommendations based on occupancy alone.
 
-### 1. General & Acute Capacity Resilience
+**1️⃣ 1. General & Acute Capacity Resilience**
 
 **Finding:** General & Acute occupancy was frequently above the project's 90% analytical threshold during the selected period.
 
@@ -399,7 +377,7 @@ The following management implications are developed from the descriptive KH03 fi
 
 Further assessment should consider staffing availability, bed closures, discharge delays, patient acuity and local demand patterns.
 
-### 2. Sector-Level Resource Allocation
+**2️⃣ 2. Sector-Level Resource Allocation**
 
 **Finding:** Occupancy and bed-number changes differ substantially across sectors.
 
@@ -407,7 +385,7 @@ Further assessment should consider staffing availability, bed closures, discharg
 
 This should involve reviewing service-specific demand, patient outcomes, clinical requirements and the operational role of different bed types.
 
-### 3. Learning Disabilities and Maternity
+**3️⃣ 3. Learning Disabilities and Maternity**
 
 **Finding:** Learning Disabilities and Maternity reported lower occupancy than General & Acute in the latest KH03 snapshot.
 
@@ -423,7 +401,7 @@ Potential areas for assessment include:
 
 Lower occupancy alone does not demonstrate that beds are unnecessary. Any potential bed reduction or reallocation should be evaluated alongside the capacity and effectiveness of alternative services, particularly community and social care support.
 
-### 4. Data-Informed Operational Planning
+**4️⃣ 4. Data-Informed Operational Planning**
 
 The KH03 analysis demonstrates how public aggregate data can identify utilisation patterns and potential areas for further investigation.
 
@@ -431,9 +409,9 @@ However, aggregate occupancy data should be combined with local operational info
 
 ---
 
-## Limitations
+**⚠️ LIMITATIONS**
 
-### Synthetic Data
+**🧫 Synthetic Data**
 
 - The synthetic dataset does not represent actual hospital patients.
 - Relationships between variables are predefined simulation assumptions.
@@ -441,7 +419,7 @@ However, aggregate occupancy data should be combined with local operational info
 - Synthetic bed-capacity variables do not represent daily bed availability or occupied bed days.
 - Synthetic results cannot support real-world clinical or causal conclusions.
 
-### KH03 Data
+**🏥 KH03 Data**
 
 - KH03 is aggregate-level data and does not provide patient-level admission histories.
 - Average bed numbers are not equivalent to real-time available beds.
@@ -451,7 +429,7 @@ However, aggregate occupancy data should be combined with local operational info
 - Low sector occupancy does not by itself prove that beds are avoidable or that capacity should be reduced.
 - Aggregate results do not establish the cause of observed operational patterns.
 
-### Interpretation of Management Recommendations
+**💬 Interpretation of Management Recommendations**
 
 Management implications are exploratory and should be validated against local demand, staffing, patient safety, outcomes, discharge pathways and community service capacity.
 
@@ -459,7 +437,7 @@ The analysis is intended to support decision-making and identify questions for f
 
 ---
 
-## Future Development
+**🚀 FUTURE DEVELOPMENT**
 
 Potential future extensions include:
 
@@ -472,7 +450,7 @@ Potential future extensions include:
 
 ---
 
-## References
+**🔗 REFERENCES**
 
 1. NHS England. *Bed Availability and Occupancy (KH03).*  
    https://www.england.nhs.uk/statistics/statistical-work-areas/bed-availability-and-occupancy/bed-availability-and-occupancy-kh03/
@@ -489,14 +467,17 @@ Potential future extensions include:
 5. Matplotlib Documentation.  
    https://matplotlib.org/stable/
 
+**🤝 AI USAGE DECLARATION**
 
-# AI Usage Declaration
+---
 
-## AI Tools Used
+**✨ AI TOOLS USED**
 
 - ChatGPT (OpenAI)
 
-## Purpose of AI Assistance
+---
+
+**✨ PURPOSE OF AI ASSISTANCE**
 
 AI was used as a development and analytical support tool throughout the project, including:
 
@@ -507,7 +488,9 @@ AI was used as a development and analytical support tool throughout the project,
 - Assistance with interpreting visualisations, statistical outputs, and analytical findings
 - Suggestions for presenting results and developing management implications
 
-## Human Contribution
+---
+
+**✨ HUMAN CONTRIBUTION**
 
 The project author actively participated in the design, implementation, and refinement of the project workflow.
 
@@ -515,10 +498,10 @@ The author reviewed, tested, debugged, and adapted AI-generated code, and made d
 
 The author independently reviewed the generated charts, tables, and analytical outputs, and developed the final interpretation of findings and their potential management implications, especially in the "Management Insights and Implications" part.
 
-## Transparency and Responsibility
+---
+
+**✨ TRANSPARENCY AND RESPONSIBILITY**
 
 AI assistance was used as a support tool rather than a substitute for the author's own analytical judgement.
 
 The project author is responsible for the final implementation, methodological decisions, interpretation of results, and verification of the project's outputs. All findings are presented with consideration of the limitations of the synthetic data and the public NHS KH03 dataset.
-
-
