@@ -1,0 +1,25 @@
+HOSPITAL OPERATIONS ANALYSIS
+============================================================
+
+This report summarises operational patterns in a synthetic
+hospital admissions dataset.
+
+OBSERVED FINDINGS
+------------------------------------------------------------
+
+1. Highest admission volume: Surgery recorded 257 admissions, the highest among the departments.
+2. Longest average length of stay: Orthopaedics had a mean LOS of 12.86 days.
+3. Highest total LOS days: Orthopaedics accounted for 1967 total hospital stay days.
+4. Highest emergency admission share: General Medicine had 65.95% emergency admissions.
+5. Highest elective admission share: Surgery had 64.59% elective admissions.
+6. Highest simulated readmission rate: General Medicine had a simulated rate of 15.52%. This is a synthetic indicator and does not represent real hospital readmission performance.
+7. Potential area for investigation: departments with longer average LOS or higher total LOS days may warrant further investigation into patient pathways, discharge processes, and resource planning. These synthetic results do not establish the cause of longer stays.
+
+IMPORTANT LIMITATIONS
+------------------------------------------------------------
+
+- The dataset is synthetic and does not represent a real hospital.
+- Readmission rates are simulated.
+- Findings describe patterns, not causal relationships.
+- Bed occupancy cannot be calculated from the current
+  department-level bed_capacity field.

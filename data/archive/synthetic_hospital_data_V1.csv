@@ -1,0 +1,1001 @@
+admission_id,patient_id,admission_date,discharge_date,department,admission_type,age,sex,length_of_stay_days,readmitted_30d,bed_capacity
+A0442,P0442,2025-01-01,2025-01-14,Cardiology,Elective,77,Female,13,0,35
+A0259,P0259,2025-01-01,2025-01-08,Cardiology,Elective,68,Male,7,0,35
+A0316,P0316,2025-01-01,2025-01-05,General Medicine,Elective,63,Male,4,0,45
+A0789,P0789,2025-01-02,2025-01-05,Surgery,Transfer,57,Female,3,0,40
+A0646,P0646,2025-01-02,2025-01-03,Surgery,Emergency,48,Female,1,0,40
+A0628,P0628,2025-01-02,2025-01-09,Cardiology,Elective,49,Female,7,0,35
+A0401,P0401,2025-01-03,2025-01-09,General Medicine,Emergency,69,Female,6,0,45
+A0202,P0202,2025-01-03,2025-01-07,Surgery,Elective,38,Female,4,0,40
+A0443,P0443,2025-01-04,2025-01-10,Respiratory,Transfer,68,Female,6,0,25
+A0975,P0975,2025-01-07,2025-01-14,General Medicine,Emergency,53,Female,7,1,45
+A0090,P0090,2025-01-07,2025-01-09,Orthopaedics,Emergency,65,Male,2,0,30
+A0171,P0171,2025-01-08,2025-01-09,General Medicine,Emergency,36,Female,1,0,45
+A0712,P0712,2025-01-09,2025-01-19,Respiratory,Elective,38,Male,10,1,25
+A0138,P0138,2025-01-09,2025-01-27,Orthopaedics,Emergency,62,Female,18,0,30
+A0261,P0261,2025-01-09,2025-01-15,Cardiology,Elective,76,Male,6,0,35
+A0223,P0223,2025-01-10,2025-01-20,Respiratory,Emergency,48,Female,10,0,25
+A0469,P0469,2025-01-10,2025-01-17,Cardiology,Elective,73,Female,7,0,35
+A0410,P0410,2025-01-10,2025-01-16,Surgery,Transfer,62,Male,6,0,40
+A0636,P0636,2025-01-10,2025-01-15,Cardiology,Emergency,72,Female,5,0,35
+A0329,P0329,2025-01-10,2025-01-21,Respiratory,Elective,63,Female,11,1,25
+A0559,P0559,2025-01-11,2025-01-31,Orthopaedics,Emergency,68,Male,20,0,30
+A0263,P0263,2025-01-12,2025-01-19,General Medicine,Elective,46,Male,7,0,45
+A0951,P0951,2025-01-12,2025-01-19,Orthopaedics,Emergency,41,Male,7,0,30
+A0499,P0499,2025-01-12,2025-01-22,General Medicine,Transfer,52,Male,10,0,45
+A0322,P0322,2025-01-13,2025-01-28,Orthopaedics,Emergency,59,Male,15,0,30
+A0866,P0866,2025-01-13,2025-01-19,Surgery,Emergency,67,Male,6,0,40
+A0764,P0764,2025-01-13,2025-01-21,Cardiology,Elective,43,Male,8,0,35
+A0630,P0630,2025-01-14,2025-01-22,Surgery,Emergency,66,Female,8,0,40
+A0203,P0203,2025-01-14,2025-01-27,Orthopaedics,Elective,56,Male,13,0,30
+A0772,P0772,2025-01-15,2025-02-01,Orthopaedics,Emergency,38,Male,17,0,30
+A0881,P0881,2025-01-15,2025-01-23,General Medicine,Emergency,84,Male,8,0,45
+A0728,P0728,2025-01-15,2025-01-25,Cardiology,Elective,49,Male,10,0,35
+A0038,P0038,2025-01-15,2025-01-30,Orthopaedics,Elective,37,Female,15,0,30
+A0339,P0339,2025-01-16,2025-01-22,Cardiology,Emergency,47,Male,6,0,35
+A0522,P0522,2025-01-16,2025-01-17,General Medicine,Emergency,47,Male,1,0,45
+A0371,P0371,2025-01-16,2025-01-25,Surgery,Transfer,71,Male,9,0,40
+A0780,P0780,2025-01-16,2025-01-25,Surgery,Elective,52,Female,9,0,40
+A0412,P0412,2025-01-18,2025-01-21,Respiratory,Elective,47,Male,3,0,25
+A0972,P0972,2025-01-18,2025-01-27,Cardiology,Emergency,76,Male,9,0,35
+A0884,P0884,2025-01-18,2025-01-24,Orthopaedics,Elective,54,Female,6,0,30
+A0314,P0314,2025-01-19,2025-01-21,General Medicine,Emergency,88,Female,2,1,45
+A0618,P0618,2025-01-19,2025-01-27,General Medicine,Elective,58,Male,8,0,45
+A0505,P0505,2025-01-19,2025-01-31,Orthopaedics,Emergency,44,Female,12,0,30
+A0278,P0278,2025-01-19,2025-01-23,Orthopaedics,Emergency,54,Female,4,0,30
+A0488,P0488,2025-01-20,2025-02-01,General Medicine,Emergency,41,Male,12,0,45
+A0657,P0657,2025-01-21,2025-01-28,Surgery,Transfer,59,Other,7,0,40
+A0788,P0788,2025-01-22,2025-01-24,General Medicine,Elective,44,Female,2,0,45
+A0002,P0002,2025-01-22,2025-01-24,General Medicine,Elective,44,Male,2,0,45
+A0460,P0460,2025-01-22,2025-01-27,Respiratory,Emergency,31,Male,5,0,25
+A0982,P0982,2025-01-22,2025-01-23,Surgery,Emergency,68,Male,1,0,40
+A0373,P0373,2025-01-22,2025-01-28,General Medicine,Transfer,37,Female,6,0,45
+A0129,P0129,2025-01-23,2025-02-04,Cardiology,Elective,40,Male,12,0,35
+A0525,P0525,2025-01-23,2025-01-31,Cardiology,Emergency,43,Female,8,0,35
+A0804,P0804,2025-01-23,2025-02-10,Orthopaedics,Elective,54,Female,18,0,30
+A0888,P0888,2025-01-23,2025-01-28,Cardiology,Elective,45,Male,5,0,35
+A0440,P0440,2025-01-24,2025-01-29,Respiratory,Elective,38,Male,5,0,25
+A0964,P0964,2025-01-24,2025-01-28,Cardiology,Emergency,50,Male,4,0,35
+A0331,P0331,2025-01-24,2025-02-05,Respiratory,Transfer,28,Female,12,0,25
+A0711,P0711,2025-01-24,2025-02-03,Surgery,Emergency,42,Female,10,0,40
+A0312,P0312,2025-01-24,2025-01-28,General Medicine,Elective,59,Male,4,0,45
+A0232,P0232,2025-01-25,2025-01-29,General Medicine,Elective,29,Male,4,0,45
+A0591,P0591,2025-01-25,2025-01-30,Surgery,Transfer,71,Male,5,0,40
+A0705,P0705,2025-01-25,2025-02-02,General Medicine,Transfer,68,Female,8,0,45
+A0795,P0795,2025-01-25,2025-01-29,Cardiology,Transfer,76,Male,4,0,35
+A0025,P0025,2025-01-26,2025-01-27,Surgery,Emergency,71,Female,1,0,40
+A0479,P0479,2025-01-28,2025-02-01,Respiratory,Emergency,45,Female,4,0,25
+A0669,P0669,2025-01-28,2025-02-03,General Medicine,Elective,65,Female,6,0,45
+A0856,P0856,2025-01-28,2025-01-31,Orthopaedics,Emergency,64,Female,3,0,30
+A0752,P0752,2025-01-29,2025-02-10,General Medicine,Elective,75,Female,12,0,45
+A0635,P0635,2025-01-30,2025-02-02,Cardiology,Emergency,59,Male,3,0,35
+A0529,P0529,2025-01-31,2025-02-08,Surgery,Emergency,43,Male,8,0,40
+A0865,P0865,2025-01-31,2025-02-02,Cardiology,Elective,18,Female,2,0,35
+A0317,P0317,2025-01-31,2025-02-12,General Medicine,Elective,33,Female,12,0,45
+A0366,P0366,2025-01-31,2025-02-05,General Medicine,Emergency,70,Female,5,0,45
+A0854,P0854,2025-02-01,2025-02-10,Surgery,Elective,59,Male,9,0,40
+A0033,P0033,2025-02-02,2025-02-11,General Medicine,Elective,46,Male,9,0,45
+A0912,P0912,2025-02-02,2025-02-09,Surgery,Emergency,53,Male,7,0,40
+A0340,P0340,2025-02-02,2025-02-10,Surgery,Emergency,50,Female,8,0,40
+A0082,P0082,2025-02-02,2025-02-06,General Medicine,Transfer,73,Male,4,0,45
+A0816,P0816,2025-02-03,2025-02-05,Surgery,Transfer,18,Female,2,0,40
+A0594,P0594,2025-02-03,2025-02-15,Orthopaedics,Elective,95,Male,12,0,30
+A0453,P0453,2025-02-03,2025-02-12,Respiratory,Elective,67,Female,9,0,25
+A0266,P0266,2025-02-03,2025-02-16,Cardiology,Transfer,59,Female,13,0,35
+A0306,P0306,2025-02-04,2025-02-22,Orthopaedics,Elective,55,Male,18,0,30
+A0321,P0321,2025-02-04,2025-02-05,Surgery,Emergency,72,Male,1,0,40
+A0742,P0742,2025-02-04,2025-02-17,Cardiology,Emergency,54,Male,13,0,35
+A0472,P0472,2025-02-05,2025-02-09,Orthopaedics,Emergency,50,Female,4,1,30
+A0957,P0957,2025-02-05,2025-02-08,Surgery,Transfer,44,Female,3,0,40
+A0502,P0502,2025-02-05,2025-02-10,Surgery,Elective,46,Male,5,1,40
+A0682,P0682,2025-02-05,2025-02-07,General Medicine,Elective,52,Female,2,0,45
+A0515,P0515,2025-02-06,2025-02-10,General Medicine,Elective,33,Male,4,1,45
+A0423,P0423,2025-02-06,2025-02-17,Cardiology,Emergency,49,Female,11,0,35
+A0623,P0623,2025-02-06,2025-02-09,Surgery,Elective,37,Male,3,0,40
+A0556,P0556,2025-02-06,2025-02-07,General Medicine,Emergency,60,Female,1,1,45
+A0946,P0946,2025-02-07,2025-02-15,General Medicine,Elective,28,Male,8,0,45
+A0177,P0177,2025-02-07,2025-02-15,General Medicine,Emergency,26,Male,8,0,45
+A0475,P0475,2025-02-07,2025-02-10,General Medicine,Transfer,33,Female,3,0,45
+A0265,P0265,2025-02-07,2025-02-14,Surgery,Elective,78,Female,7,0,40
+A0615,P0615,2025-02-07,2025-02-13,General Medicine,Elective,59,Male,6,0,45
+A0504,P0504,2025-02-08,2025-02-15,Orthopaedics,Elective,53,Female,7,0,30
+A0911,P0911,2025-02-09,2025-02-16,Surgery,Elective,38,Female,7,0,40
+A0244,P0244,2025-02-09,2025-02-12,Orthopaedics,Emergency,18,Male,3,0,30
+A0215,P0215,2025-02-10,2025-02-20,Respiratory,Elective,53,Female,10,0,25
+A0853,P0853,2025-02-10,2025-02-14,Surgery,Elective,82,Male,4,0,40
+A0506,P0506,2025-02-10,2025-02-17,Surgery,Elective,66,Female,7,0,40
+A0723,P0723,2025-02-10,2025-02-15,Cardiology,Emergency,24,Male,5,0,35
+A0214,P0214,2025-02-10,2025-02-13,Surgery,Emergency,66,Female,3,0,40
+A0269,P0269,2025-02-11,2025-02-22,Cardiology,Transfer,59,Male,11,1,35
+A0786,P0786,2025-02-11,2025-02-22,General Medicine,Elective,46,Female,11,0,45
+A0681,P0681,2025-02-11,2025-02-24,Cardiology,Emergency,56,Male,13,0,35
+A0700,P0700,2025-02-11,2025-02-21,General Medicine,Emergency,44,Male,10,0,45
+A0364,P0364,2025-02-12,2025-02-22,Cardiology,Transfer,69,Female,10,0,35
+A0923,P0923,2025-02-13,2025-02-20,Respiratory,Elective,30,Female,7,0,25
+A0510,P0510,2025-02-13,2025-02-17,Cardiology,Transfer,72,Male,4,0,35
+A0823,P0823,2025-02-14,2025-02-17,General Medicine,Emergency,77,Male,3,1,45
+A0830,P0830,2025-02-14,2025-02-23,General Medicine,Emergency,29,Female,9,0,45
+A0080,P0080,2025-02-14,2025-02-21,Surgery,Emergency,85,Female,7,0,40
+A0550,P0550,2025-02-15,2025-02-17,General Medicine,Elective,69,Male,2,0,45
+A0697,P0697,2025-02-15,2025-02-20,Respiratory,Elective,63,Female,5,0,25
+A0699,P0699,2025-02-15,2025-03-01,Respiratory,Emergency,70,Male,14,1,25
+A0104,P0104,2025-02-15,2025-02-22,Surgery,Emergency,37,Male,7,0,40
+A0909,P0909,2025-02-15,2025-02-22,General Medicine,Elective,42,Male,7,0,45
+A0819,P0819,2025-02-15,2025-02-24,Respiratory,Emergency,48,Female,9,0,25
+A0006,P0006,2025-02-15,2025-02-20,Surgery,Elective,58,Female,5,0,40
+A0431,P0431,2025-02-16,2025-02-24,Surgery,Emergency,76,Female,8,1,40
+A0085,P0085,2025-02-16,2025-03-01,Cardiology,Transfer,82,Male,13,0,35
+A0207,P0207,2025-02-17,2025-02-25,Cardiology,Elective,62,Male,8,0,35
+A0480,P0480,2025-02-17,2025-02-23,General Medicine,Emergency,43,Male,6,0,45
+A0761,P0761,2025-02-17,2025-02-27,Respiratory,Emergency,59,Male,10,0,25
+A0210,P0210,2025-02-18,2025-02-28,Orthopaedics,Emergency,45,Female,10,0,30
+A0378,P0378,2025-02-18,2025-02-23,General Medicine,Elective,53,Other,5,0,45
+A0234,P0234,2025-02-18,2025-02-25,Orthopaedics,Elective,48,Female,7,0,30
+A0727,P0727,2025-02-18,2025-02-25,General Medicine,Elective,55,Male,7,0,45
+A0108,P0108,2025-02-19,2025-02-20,General Medicine,Emergency,60,Male,1,0,45
+A0736,P0736,2025-02-19,2025-02-28,Respiratory,Elective,24,Female,9,1,25
+A0302,P0302,2025-02-20,2025-03-01,Cardiology,Emergency,44,Male,9,0,35
+A0519,P0519,2025-02-20,2025-02-22,Cardiology,Elective,86,Female,2,0,35
+A0330,P0330,2025-02-21,2025-02-22,General Medicine,Elective,76,Female,1,0,45
+A0063,P0063,2025-02-22,2025-03-06,Orthopaedics,Elective,53,Male,12,0,30
+A0889,P0889,2025-02-22,2025-02-25,Cardiology,Emergency,85,Male,3,0,35
+A0891,P0891,2025-02-22,2025-03-03,General Medicine,Elective,69,Male,9,0,45
+A0639,P0639,2025-02-23,2025-03-02,Surgery,Emergency,25,Female,7,0,40
+A0663,P0663,2025-02-23,2025-02-25,Cardiology,Elective,43,Male,2,0,35
+A0008,P0008,2025-02-23,2025-02-26,Surgery,Elective,33,Male,3,0,40
+A0222,P0222,2025-02-24,2025-02-28,Orthopaedics,Transfer,39,Female,4,0,30
+A0886,P0886,2025-02-24,2025-03-07,General Medicine,Elective,40,Male,11,0,45
+A0308,P0308,2025-02-24,2025-03-02,Respiratory,Elective,73,Male,6,0,25
+A0013,P0013,2025-02-24,2025-03-07,Respiratory,Emergency,57,Male,11,0,25
+A0249,P0249,2025-02-25,2025-02-28,General Medicine,Emergency,76,Female,3,0,45
+A0792,P0792,2025-02-25,2025-02-28,General Medicine,Emergency,56,Female,3,0,45
+A0868,P0868,2025-02-25,2025-03-05,Surgery,Emergency,84,Male,8,0,40
+A0427,P0427,2025-02-25,2025-03-01,General Medicine,Emergency,38,Other,4,0,45
+A0660,P0660,2025-02-26,2025-03-04,General Medicine,Emergency,71,Other,6,0,45
+A0369,P0369,2025-02-27,2025-03-02,General Medicine,Elective,42,Male,3,0,45
+A0933,P0933,2025-02-27,2025-03-01,General Medicine,Emergency,28,Male,2,0,45
+A0433,P0433,2025-02-27,2025-03-03,Respiratory,Emergency,37,Female,4,0,25
+A0095,P0095,2025-02-27,2025-03-11,General Medicine,Emergency,33,Male,12,0,45
+A0720,P0720,2025-02-27,2025-03-05,Surgery,Elective,51,Female,6,0,40
+A0596,P0596,2025-02-28,2025-03-09,General Medicine,Elective,68,Male,9,0,45
+A0940,P0940,2025-03-01,2025-03-05,Cardiology,Elective,68,Female,4,0,35
+A0297,P0297,2025-03-01,2025-03-06,Surgery,Elective,88,Female,5,0,40
+A0200,P0200,2025-03-01,2025-03-07,General Medicine,Elective,60,Female,6,1,45
+A0328,P0328,2025-03-01,2025-03-05,Orthopaedics,Elective,29,Female,4,0,30
+A0534,P0534,2025-03-02,2025-03-08,Respiratory,Emergency,75,Male,6,0,25
+A0103,P0103,2025-03-02,2025-03-09,General Medicine,Emergency,43,Female,7,0,45
+A0805,P0805,2025-03-02,2025-03-08,Cardiology,Elective,66,Female,6,0,35
+A0051,P0051,2025-03-02,2025-03-05,Cardiology,Transfer,59,Male,3,1,35
+A0450,P0450,2025-03-02,2025-03-05,Respiratory,Emergency,65,Male,3,0,25
+A0931,P0931,2025-03-03,2025-03-07,General Medicine,Emergency,22,Male,4,0,45
+A0478,P0478,2025-03-04,2025-03-10,Respiratory,Emergency,37,Male,6,0,25
+A0248,P0248,2025-03-04,2025-03-13,General Medicine,Emergency,62,Male,9,0,45
+A0147,P0147,2025-03-04,2025-03-10,General Medicine,Emergency,67,Male,6,1,45
+A0032,P0032,2025-03-04,2025-03-10,Surgery,Elective,57,Female,6,1,40
+A0275,P0275,2025-03-04,2025-03-13,Respiratory,Emergency,48,Male,9,0,25
+A0370,P0370,2025-03-04,2025-03-10,Surgery,Elective,53,Female,6,0,40
+A0368,P0368,2025-03-04,2025-03-12,Respiratory,Transfer,86,Female,8,0,25
+A0381,P0381,2025-03-05,2025-03-12,Orthopaedics,Transfer,47,Other,7,0,30
+A0483,P0483,2025-03-05,2025-03-11,Orthopaedics,Emergency,35,Male,6,1,30
+A0926,P0926,2025-03-06,2025-03-12,General Medicine,Emergency,46,Male,6,0,45
+A0613,P0613,2025-03-06,2025-03-10,Surgery,Elective,22,Male,4,0,40
+A0741,P0741,2025-03-07,2025-03-18,Cardiology,Elective,48,Female,11,0,35
+A0385,P0385,2025-03-07,2025-03-17,General Medicine,Emergency,34,Male,10,0,45
+A0929,P0929,2025-03-07,2025-03-24,Orthopaedics,Elective,78,Female,17,0,30
+A0944,P0944,2025-03-08,2025-03-12,General Medicine,Elective,45,Male,4,0,45
+A0674,P0674,2025-03-08,2025-03-12,Respiratory,Emergency,63,Male,4,0,25
+A0738,P0738,2025-03-08,2025-03-16,General Medicine,Emergency,58,Male,8,0,45
+A0071,P0071,2025-03-09,2025-03-15,General Medicine,Transfer,67,Female,6,1,45
+A0810,P0810,2025-03-09,2025-03-19,Surgery,Emergency,49,Male,10,0,40
+A0220,P0220,2025-03-10,2025-03-21,General Medicine,Elective,52,Female,11,0,45
+A0392,P0392,2025-03-10,2025-03-16,Cardiology,Elective,62,Male,6,0,35
+A0554,P0554,2025-03-10,2025-03-15,Surgery,Elective,57,Female,5,0,40
+A0993,P0993,2025-03-10,2025-03-13,Surgery,Emergency,67,Female,3,0,40
+A0851,P0851,2025-03-10,2025-03-18,Cardiology,Elective,72,Female,8,0,35
+A0861,P0861,2025-03-10,2025-03-24,Respiratory,Elective,65,Male,14,0,25
+A0890,P0890,2025-03-11,2025-03-17,Respiratory,Emergency,71,Male,6,0,25
+A0466,P0466,2025-03-11,2025-03-18,Respiratory,Elective,36,Male,7,1,25
+A0094,P0094,2025-03-12,2025-03-24,General Medicine,Emergency,51,Female,12,0,45
+A0745,P0745,2025-03-12,2025-03-30,Orthopaedics,Transfer,77,Male,18,0,30
+A0815,P0815,2025-03-12,2025-03-22,Cardiology,Elective,60,Male,10,0,35
+A0813,P0813,2025-03-12,2025-03-22,Surgery,Emergency,69,Female,10,0,40
+A0511,P0511,2025-03-12,2025-03-21,Cardiology,Elective,53,Female,9,0,35
+A0116,P0116,2025-03-13,2025-03-22,Surgery,Emergency,35,Female,9,1,40
+A0900,P0900,2025-03-13,2025-03-19,Orthopaedics,Emergency,86,Female,6,0,30
+A0643,P0643,2025-03-13,2025-03-23,Cardiology,Transfer,45,Female,10,1,35
+A0349,P0349,2025-03-13,2025-03-23,Orthopaedics,Elective,58,Female,10,0,30
+A0870,P0870,2025-03-14,2025-03-22,General Medicine,Elective,75,Male,8,1,45
+A0496,P0496,2025-03-14,2025-03-26,Orthopaedics,Elective,39,Male,12,0,30
+A0765,P0765,2025-03-14,2025-03-15,Surgery,Emergency,38,Female,1,0,40
+A0773,P0773,2025-03-14,2025-03-30,Orthopaedics,Transfer,34,Male,16,0,30
+A0474,P0474,2025-03-15,2025-03-19,Cardiology,Elective,81,Male,4,0,35
+A0360,P0360,2025-03-15,2025-04-03,Orthopaedics,Emergency,53,Female,19,0,30
+A0277,P0277,2025-03-16,2025-03-22,General Medicine,Emergency,33,Male,6,0,45
+A0523,P0523,2025-03-16,2025-03-28,Cardiology,Emergency,58,Male,12,0,35
+A0470,P0470,2025-03-17,2025-04-05,Orthopaedics,Emergency,71,Male,19,0,30
+A0444,P0444,2025-03-17,2025-03-28,Cardiology,Transfer,55,Female,11,0,35
+A0734,P0734,2025-03-17,2025-03-19,General Medicine,Emergency,58,Male,2,1,45
+A0602,P0602,2025-03-17,2025-03-22,Surgery,Emergency,89,Male,5,0,40
+A0553,P0553,2025-03-18,2025-03-25,Cardiology,Emergency,69,Female,7,0,35
+A0462,P0462,2025-03-18,2025-03-20,Cardiology,Emergency,76,Male,2,0,35
+A0839,P0839,2025-03-18,2025-03-22,General Medicine,Elective,48,Female,4,0,45
+A0665,P0665,2025-03-18,2025-03-26,General Medicine,Elective,57,Female,8,0,45
+A0874,P0874,2025-03-19,2025-03-22,General Medicine,Emergency,57,Male,3,0,45
+A0194,P0194,2025-03-19,2025-03-28,Surgery,Elective,51,Female,9,1,40
+A0358,P0358,2025-03-19,2025-03-27,Surgery,Emergency,74,Female,8,1,40
+A0703,P0703,2025-03-20,2025-04-02,Cardiology,Elective,81,Female,13,0,35
+A0394,P0394,2025-03-20,2025-04-01,Respiratory,Elective,70,Female,12,0,25
+A0299,P0299,2025-03-20,2025-03-22,Surgery,Elective,39,Male,2,0,40
+A0241,P0241,2025-03-21,2025-03-29,Surgery,Elective,37,Male,8,0,40
+A0914,P0914,2025-03-21,2025-03-28,Surgery,Emergency,86,Male,7,0,40
+A0747,P0747,2025-03-21,2025-03-23,General Medicine,Transfer,49,Female,2,0,45
+A0315,P0315,2025-03-22,2025-03-28,General Medicine,Transfer,78,Male,6,0,45
+A0936,P0936,2025-03-22,2025-03-25,General Medicine,Emergency,37,Male,3,0,45
+A0968,P0968,2025-03-22,2025-03-30,Cardiology,Elective,47,Male,8,0,35
+A0175,P0175,2025-03-24,2025-03-30,Cardiology,Elective,63,Female,6,1,35
+A0293,P0293,2025-03-25,2025-03-28,Surgery,Elective,46,Female,3,1,40
+A0882,P0882,2025-03-25,2025-03-29,Respiratory,Emergency,54,Male,4,0,25
+A0209,P0209,2025-03-25,2025-04-03,Cardiology,Elective,63,Female,9,0,35
+A0641,P0641,2025-03-26,2025-03-30,Respiratory,Elective,62,Female,4,0,25
+A0667,P0667,2025-03-27,2025-03-29,Surgery,Elective,95,Male,2,0,40
+A0967,P0967,2025-03-27,2025-04-06,Surgery,Elective,95,Female,10,0,40
+A0182,P0182,2025-03-27,2025-04-03,Surgery,Emergency,67,Female,7,1,40
+A0253,P0253,2025-03-28,2025-04-09,Orthopaedics,Elective,69,Female,12,0,30
+A0487,P0487,2025-03-28,2025-04-11,Orthopaedics,Elective,44,Male,14,0,30
+A0162,P0162,2025-03-28,2025-03-31,Surgery,Elective,58,Male,3,0,40
+A0687,P0687,2025-03-28,2025-04-06,General Medicine,Emergency,41,Male,9,0,45
+A0751,P0751,2025-03-28,2025-04-05,General Medicine,Elective,72,Female,8,0,45
+A0100,P0100,2025-03-29,2025-04-07,Surgery,Elective,55,Male,9,1,40
+A0237,P0237,2025-03-30,2025-04-13,Orthopaedics,Emergency,49,Female,14,0,30
+A0399,P0399,2025-03-31,2025-04-10,Orthopaedics,Elective,65,Male,10,0,30
+A0126,P0126,2025-04-01,2025-04-19,Orthopaedics,Elective,28,Female,18,0,30
+A0079,P0079,2025-04-02,2025-04-13,Orthopaedics,Elective,41,Male,11,0,30
+A0608,P0608,2025-04-02,2025-04-10,Cardiology,Elective,57,Female,8,0,35
+A0421,P0421,2025-04-02,2025-04-14,Respiratory,Elective,71,Male,12,0,25
+A0346,P0346,2025-04-02,2025-04-05,Surgery,Emergency,23,Female,3,0,40
+A0188,P0188,2025-04-02,2025-04-06,Cardiology,Emergency,79,Male,4,0,35
+A0418,P0418,2025-04-03,2025-04-06,Surgery,Elective,90,Female,3,0,40
+A0895,P0895,2025-04-03,2025-04-11,Surgery,Elective,36,Male,8,0,40
+A0492,P0492,2025-04-04,2025-04-18,Respiratory,Emergency,62,Male,14,0,25
+A0301,P0301,2025-04-05,2025-04-10,Surgery,Emergency,36,Female,5,0,40
+A0238,P0238,2025-04-06,2025-04-10,Surgery,Elective,95,Male,4,0,40
+A0658,P0658,2025-04-06,2025-04-10,General Medicine,Elective,59,Male,4,0,45
+A0577,P0577,2025-04-06,2025-04-11,Surgery,Emergency,49,Male,5,0,40
+A0333,P0333,2025-04-06,2025-04-17,Respiratory,Elective,62,Female,11,0,25
+A0430,P0430,2025-04-06,2025-04-13,Surgery,Elective,67,Female,7,0,40
+A0106,P0106,2025-04-08,2025-04-19,Respiratory,Transfer,46,Male,11,0,25
+A0045,P0045,2025-04-09,2025-04-10,Surgery,Elective,54,Female,1,0,40
+A0955,P0955,2025-04-09,2025-04-13,Surgery,Transfer,77,Female,4,0,40
+A0849,P0849,2025-04-10,2025-04-24,Cardiology,Elective,81,Male,14,0,35
+A0109,P0109,2025-04-10,2025-04-20,Cardiology,Elective,71,Female,10,0,35
+A0111,P0111,2025-04-10,2025-04-30,Orthopaedics,Elective,58,Male,20,0,30
+A0311,P0311,2025-04-10,2025-04-25,Orthopaedics,Elective,49,Other,15,0,30
+A0871,P0871,2025-04-11,2025-04-21,Respiratory,Elective,41,Female,10,0,25
+A0110,P0110,2025-04-11,2025-04-17,Surgery,Elective,29,Male,6,0,40
+A0787,P0787,2025-04-11,2025-04-17,Surgery,Elective,29,Male,6,0,40
+A0706,P0706,2025-04-11,2025-04-18,Orthopaedics,Elective,80,Female,7,0,30
+A0979,P0979,2025-04-11,2025-04-25,Orthopaedics,Transfer,75,Male,14,1,30
+A0193,P0193,2025-04-12,2025-04-15,Cardiology,Emergency,67,Male,3,0,35
+A0812,P0812,2025-04-12,2025-04-19,Cardiology,Elective,38,Male,7,0,35
+A0219,P0219,2025-04-12,2025-04-22,Surgery,Elective,44,Male,10,0,40
+A0186,P0186,2025-04-13,2025-04-26,Respiratory,Emergency,58,Male,13,0,25
+A0229,P0229,2025-04-13,2025-04-21,Respiratory,Elective,55,Female,8,0,25
+A0197,P0197,2025-04-13,2025-04-16,Orthopaedics,Elective,64,Male,3,0,30
+A0398,P0398,2025-04-13,2025-04-21,General Medicine,Elective,76,Female,8,0,45
+A0041,P0041,2025-04-13,2025-04-20,General Medicine,Emergency,47,Female,7,0,45
+A0419,P0419,2025-04-13,2025-04-27,Cardiology,Elective,83,Male,14,0,35
+A0541,P0541,2025-04-13,2025-04-17,Surgery,Elective,49,Male,4,0,40
+A0807,P0807,2025-04-13,2025-04-16,Respiratory,Elective,68,Female,3,0,25
+A0583,P0583,2025-04-14,2025-04-28,Cardiology,Elective,92,Female,14,1,35
+A0255,P0255,2025-04-15,2025-04-17,General Medicine,Elective,39,Male,2,1,45
+A0273,P0273,2025-04-16,2025-04-20,Cardiology,Transfer,54,Male,4,0,35
+A0467,P0467,2025-04-17,2025-04-26,Respiratory,Emergency,47,Male,9,0,25
+A0997,P0997,2025-04-17,2025-04-20,Respiratory,Elective,75,Male,3,0,25
+A0776,P0776,2025-04-17,2025-04-20,Surgery,Elective,39,Female,3,0,40
+A0833,P0833,2025-04-17,2025-04-24,General Medicine,Elective,79,Male,7,1,45
+A0052,P0052,2025-04-18,2025-04-24,Cardiology,Elective,67,Female,6,0,35
+A0021,P0021,2025-04-18,2025-04-23,Surgery,Elective,66,Male,5,0,40
+A0708,P0708,2025-04-18,2025-04-21,Surgery,Emergency,27,Male,3,0,40
+A0089,P0089,2025-04-18,2025-04-25,Cardiology,Elective,67,Female,7,0,35
+A0309,P0309,2025-04-19,2025-04-24,General Medicine,Elective,41,Female,5,0,45
+A0187,P0187,2025-04-19,2025-04-30,General Medicine,Elective,55,Male,11,0,45
+A0127,P0127,2025-04-19,2025-05-01,General Medicine,Emergency,18,Male,12,0,45
+A0595,P0595,2025-04-19,2025-04-23,Cardiology,Transfer,64,Female,4,0,35
+A0355,P0355,2025-04-20,2025-05-06,Orthopaedics,Elective,61,Male,16,0,30
+A0808,P0808,2025-04-20,2025-04-30,Cardiology,Elective,54,Female,10,0,35
+A0781,P0781,2025-04-21,2025-04-23,General Medicine,Elective,80,Female,2,0,45
+A0434,P0434,2025-04-22,2025-04-26,Surgery,Emergency,19,Male,4,0,40
+A0867,P0867,2025-04-22,2025-04-27,Surgery,Elective,18,Female,5,0,40
+A0167,P0167,2025-04-22,2025-04-25,Surgery,Elective,18,Male,3,0,40
+A0272,P0272,2025-04-23,2025-05-01,Cardiology,Transfer,57,Male,8,0,35
+A0016,P0016,2025-04-23,2025-04-28,General Medicine,Elective,55,Male,5,0,45
+A0130,P0130,2025-04-24,2025-05-05,Orthopaedics,Emergency,49,Male,11,1,30
+A0588,P0588,2025-04-24,2025-05-02,General Medicine,Elective,66,Female,8,0,45
+A0484,P0484,2025-04-24,2025-05-01,General Medicine,Elective,18,Female,7,0,45
+A0292,P0292,2025-04-24,2025-04-28,Cardiology,Emergency,46,Female,4,0,35
+A0271,P0271,2025-04-24,2025-05-07,Cardiology,Elective,56,Female,13,0,35
+A0928,P0928,2025-04-24,2025-04-27,Surgery,Emergency,70,Female,3,0,40
+A0552,P0552,2025-04-24,2025-05-04,Cardiology,Elective,89,Female,10,0,35
+A0526,P0526,2025-04-25,2025-05-01,General Medicine,Elective,52,Male,6,0,45
+A0283,P0283,2025-04-25,2025-05-05,General Medicine,Elective,67,Male,10,1,45
+A0152,P0152,2025-04-25,2025-05-04,Surgery,Emergency,53,Male,9,0,40
+A0921,P0921,2025-04-26,2025-05-09,Cardiology,Elective,53,Female,13,0,35
+A0537,P0537,2025-04-26,2025-05-16,Orthopaedics,Transfer,63,Male,20,0,30
+A0092,P0092,2025-04-26,2025-05-07,Respiratory,Emergency,44,Female,11,0,25
+A0347,P0347,2025-04-26,2025-04-29,Surgery,Elective,66,Female,3,0,40
+A0083,P0083,2025-04-26,2025-04-28,Surgery,Elective,62,Female,2,0,40
+A0307,P0307,2025-04-26,2025-05-08,General Medicine,Elective,36,Female,12,0,45
+A0576,P0576,2025-04-27,2025-05-03,Orthopaedics,Emergency,71,Male,6,0,30
+A0151,P0151,2025-04-27,2025-04-29,Surgery,Emergency,63,Female,2,0,40
+A0069,P0069,2025-04-27,2025-04-30,Cardiology,Emergency,19,Female,3,0,35
+A0650,P0650,2025-04-28,2025-05-01,Cardiology,Emergency,61,Male,3,0,35
+A0160,P0160,2025-04-29,2025-05-02,Surgery,Emergency,44,Female,3,0,40
+A0204,P0204,2025-04-29,2025-05-04,Cardiology,Elective,90,Other,5,0,35
+A0637,P0637,2025-04-29,2025-05-01,Respiratory,Emergency,73,Female,2,1,25
+A0367,P0367,2025-04-30,2025-05-02,Surgery,Elective,73,Female,2,0,40
+A0323,P0323,2025-04-30,2025-05-09,General Medicine,Elective,18,Male,9,0,45
+A0461,P0461,2025-05-01,2025-05-14,Orthopaedics,Emergency,38,Male,13,0,30
+A0030,P0030,2025-05-02,2025-05-07,Respiratory,Emergency,61,Female,5,0,25
+A0485,P0485,2025-05-02,2025-05-10,Cardiology,Emergency,51,Male,8,0,35
+A0327,P0327,2025-05-02,2025-05-07,Surgery,Elective,77,Male,5,0,40
+A0074,P0074,2025-05-02,2025-05-03,General Medicine,Elective,37,Female,1,0,45
+A0740,P0740,2025-05-02,2025-05-07,General Medicine,Elective,43,Female,5,0,45
+A0491,P0491,2025-05-02,2025-05-15,Respiratory,Elective,59,Female,13,1,25
+A0590,P0590,2025-05-03,2025-05-10,Cardiology,Emergency,37,Male,7,1,35
+A0998,P0998,2025-05-04,2025-05-08,Cardiology,Elective,47,Male,4,0,35
+A0425,P0425,2025-05-04,2025-05-15,Respiratory,Elective,21,Female,11,1,25
+A0910,P0910,2025-05-04,2025-05-05,General Medicine,Emergency,72,Female,1,0,45
+A0585,P0585,2025-05-05,2025-05-06,Surgery,Elective,33,Female,1,0,40
+A0885,P0885,2025-05-06,2025-05-13,Cardiology,Emergency,72,Male,7,0,35
+A0282,P0282,2025-05-06,2025-05-13,Cardiology,Elective,84,Male,7,0,35
+A0562,P0562,2025-05-07,2025-05-11,General Medicine,Emergency,43,Male,4,0,45
+A0490,P0490,2025-05-07,2025-05-10,Orthopaedics,Emergency,94,Male,3,0,30
+A0053,P0053,2025-05-08,2025-05-18,Surgery,Elective,74,Female,10,0,40
+A0759,P0759,2025-05-08,2025-05-16,Cardiology,Elective,46,Male,8,0,35
+A0486,P0486,2025-05-08,2025-05-13,General Medicine,Emergency,25,Female,5,0,45
+A0827,P0827,2025-05-09,2025-05-24,Orthopaedics,Emergency,70,Female,15,0,30
+A0145,P0145,2025-05-09,2025-05-12,Orthopaedics,Elective,52,Female,3,0,30
+A0893,P0893,2025-05-09,2025-05-12,General Medicine,Transfer,57,Male,3,0,45
+A0191,P0191,2025-05-09,2025-05-11,Surgery,Emergency,48,Male,2,0,40
+A0850,P0850,2025-05-09,2025-05-16,Surgery,Transfer,62,Male,7,0,40
+A0441,P0441,2025-05-09,2025-05-18,Surgery,Emergency,48,Male,9,1,40
+A0201,P0201,2025-05-10,2025-05-19,Surgery,Elective,95,Male,9,0,40
+A0056,P0056,2025-05-10,2025-05-11,Surgery,Emergency,61,Other,1,0,40
+A0763,P0763,2025-05-10,2025-05-14,Cardiology,Emergency,59,Female,4,0,35
+A0696,P0696,2025-05-11,2025-05-30,Orthopaedics,Emergency,68,Female,19,0,30
+A0587,P0587,2025-05-11,2025-05-22,Cardiology,Emergency,69,Male,11,0,35
+A0767,P0767,2025-05-11,2025-05-25,Cardiology,Emergency,60,Male,14,1,35
+A0279,P0279,2025-05-11,2025-05-18,Surgery,Emergency,43,Male,7,0,40
+A0356,P0356,2025-05-11,2025-05-17,Orthopaedics,Elective,49,Female,6,0,30
+A0415,P0415,2025-05-12,2025-05-16,Cardiology,Emergency,38,Female,4,1,35
+A0407,P0407,2025-05-12,2025-05-18,General Medicine,Emergency,54,Other,6,0,45
+A0654,P0654,2025-05-13,2025-05-24,General Medicine,Emergency,61,Female,11,1,45
+A0680,P0680,2025-05-13,2025-05-15,General Medicine,Elective,80,Male,2,0,45
+A0724,P0724,2025-05-14,2025-05-20,Surgery,Elective,39,Female,6,0,40
+A0920,P0920,2025-05-14,2025-06-02,Orthopaedics,Emergency,56,Female,19,0,30
+A0544,P0544,2025-05-15,2025-05-24,Surgery,Transfer,62,Female,9,0,40
+A0592,P0592,2025-05-15,2025-05-22,General Medicine,Emergency,35,Male,7,0,45
+A0569,P0569,2025-05-15,2025-05-24,General Medicine,Elective,61,Male,9,0,45
+A0581,P0581,2025-05-16,2025-05-27,Orthopaedics,Emergency,74,Female,11,0,30
+A0405,P0405,2025-05-16,2025-05-25,Surgery,Elective,63,Female,9,0,40
+A0875,P0875,2025-05-16,2025-05-21,Respiratory,Elective,49,Female,5,0,25
+A0848,P0848,2025-05-17,2025-05-28,Respiratory,Elective,58,Female,11,0,25
+A0428,P0428,2025-05-17,2025-05-20,Surgery,Emergency,61,Female,3,0,40
+A0600,P0600,2025-05-18,2025-06-01,Respiratory,Elective,38,Male,14,0,25
+A0835,P0835,2025-05-18,2025-05-31,Respiratory,Elective,78,Male,13,0,25
+A0779,P0779,2025-05-18,2025-05-27,Surgery,Emergency,41,Male,9,0,40
+A0683,P0683,2025-05-18,2025-05-21,Cardiology,Emergency,95,Male,3,0,35
+A0622,P0622,2025-05-19,2025-05-29,Orthopaedics,Emergency,64,Male,10,0,30
+A0574,P0574,2025-05-19,2025-05-24,Surgery,Elective,50,Female,5,0,40
+A0852,P0852,2025-05-19,2025-05-23,Cardiology,Emergency,63,Female,4,0,35
+A0216,P0216,2025-05-19,2025-06-02,Respiratory,Elective,28,Male,14,0,25
+A0342,P0342,2025-05-20,2025-05-30,Surgery,Emergency,65,Male,10,1,40
+A0012,P0012,2025-05-20,2025-05-23,Surgery,Emergency,78,Female,3,0,40
+A0059,P0059,2025-05-20,2025-05-30,Cardiology,Emergency,52,Male,10,0,35
+A0291,P0291,2025-05-20,2025-05-25,Surgery,Emergency,44,Female,5,0,40
+A0384,P0384,2025-05-20,2025-05-27,Orthopaedics,Emergency,31,Female,7,0,30
+A0546,P0546,2025-05-21,2025-05-25,General Medicine,Elective,78,Female,4,0,45
+A0800,P0800,2025-05-21,2025-06-04,Respiratory,Elective,67,Male,14,0,25
+A0003,P0003,2025-05-21,2025-05-24,Surgery,Elective,42,Female,3,0,40
+A0374,P0374,2025-05-22,2025-06-03,General Medicine,Elective,65,Male,12,0,45
+A0225,P0225,2025-05-22,2025-05-26,General Medicine,Elective,46,Male,4,0,45
+A0140,P0140,2025-05-22,2025-06-05,Cardiology,Emergency,38,Male,14,0,35
+A0134,P0134,2025-05-22,2025-05-31,General Medicine,Emergency,44,Male,9,0,45
+A0060,P0060,2025-05-23,2025-05-31,Cardiology,Emergency,23,Male,8,0,35
+A0163,P0163,2025-05-23,2025-05-25,General Medicine,Emergency,71,Female,2,0,45
+A0524,P0524,2025-05-23,2025-05-25,Respiratory,Elective,53,Female,2,0,25
+A0073,P0073,2025-05-23,2025-05-26,Surgery,Emergency,75,Female,3,0,40
+A0746,P0746,2025-05-24,2025-05-28,Orthopaedics,Emergency,52,Female,4,0,30
+A0564,P0564,2025-05-25,2025-05-29,Respiratory,Elective,56,Male,4,0,25
+A0509,P0509,2025-05-25,2025-06-10,Orthopaedics,Emergency,50,Female,16,0,30
+A0076,P0076,2025-05-25,2025-06-03,General Medicine,Emergency,40,Female,9,0,45
+A0915,P0915,2025-05-25,2025-06-03,Surgery,Emergency,51,Male,9,0,40
+A0192,P0192,2025-05-26,2025-06-07,General Medicine,Emergency,80,Female,12,0,45
+A0357,P0357,2025-05-26,2025-05-31,Surgery,Emergency,69,Male,5,0,40
+A0473,P0473,2025-05-27,2025-06-09,Cardiology,Emergency,42,Female,13,1,35
+A0017,P0017,2025-05-27,2025-06-17,Orthopaedics,Emergency,95,Male,21,0,30
+A0749,P0749,2025-05-27,2025-06-05,Surgery,Emergency,68,Female,9,0,40
+A0698,P0698,2025-05-28,2025-06-04,Orthopaedics,Emergency,43,Male,7,0,30
+A0290,P0290,2025-05-28,2025-06-06,Cardiology,Emergency,74,Male,9,0,35
+A0495,P0495,2025-05-29,2025-06-07,Surgery,Emergency,61,Female,9,0,40
+A0420,P0420,2025-05-29,2025-06-05,Surgery,Emergency,28,Male,7,0,40
+A0070,P0070,2025-05-29,2025-06-07,General Medicine,Elective,69,Female,9,0,45
+A0925,P0925,2025-05-30,2025-06-01,Cardiology,Emergency,70,Female,2,0,35
+A0250,P0250,2025-05-30,2025-06-02,General Medicine,Emergency,55,Female,3,1,45
+A0224,P0224,2025-05-30,2025-06-06,Surgery,Elective,80,Male,7,0,40
+A0962,P0962,2025-05-30,2025-06-07,General Medicine,Elective,52,Female,8,0,45
+A0341,P0341,2025-05-30,2025-06-11,Cardiology,Elective,57,Male,12,1,35
+A0476,P0476,2025-05-30,2025-06-06,General Medicine,Transfer,86,Male,7,0,45
+A0694,P0694,2025-05-31,2025-06-07,General Medicine,Emergency,38,Female,7,0,45
+A0276,P0276,2025-05-31,2025-06-10,General Medicine,Elective,74,Female,10,0,45
+A0760,P0760,2025-06-01,2025-06-08,Orthopaedics,Elective,31,Male,7,0,30
+A0990,P0990,2025-06-01,2025-06-09,Surgery,Elective,72,Male,8,0,40
+A0762,P0762,2025-06-02,2025-06-12,Cardiology,Emergency,44,Male,10,0,35
+A0566,P0566,2025-06-02,2025-06-06,Respiratory,Elective,31,Female,4,0,25
+A0934,P0934,2025-06-03,2025-06-13,Surgery,Elective,63,Male,10,0,40
+A0999,P0999,2025-06-03,2025-06-13,Surgery,Elective,24,Other,10,0,40
+A0717,P0717,2025-06-03,2025-06-15,Orthopaedics,Transfer,66,Female,12,0,30
+A0661,P0661,2025-06-03,2025-06-07,General Medicine,Elective,67,Male,4,0,45
+A0007,P0007,2025-06-03,2025-06-12,Surgery,Elective,34,Female,9,0,40
+A0916,P0916,2025-06-04,2025-06-05,Surgery,Emergency,18,Male,1,0,40
+A0954,P0954,2025-06-04,2025-06-06,Cardiology,Elective,32,Female,2,0,35
+A0318,P0318,2025-06-04,2025-06-06,Respiratory,Elective,61,Female,2,0,25
+A0841,P0841,2025-06-05,2025-06-13,Cardiology,Elective,49,Female,8,0,35
+A0565,P0565,2025-06-05,2025-06-19,Respiratory,Emergency,33,Male,14,1,25
+A0135,P0135,2025-06-05,2025-06-20,Orthopaedics,Emergency,64,Male,15,0,30
+A0078,P0078,2025-06-05,2025-06-07,Respiratory,Emergency,27,Male,2,0,25
+A0521,P0521,2025-06-06,2025-06-16,Surgery,Emergency,61,Other,10,0,40
+A0157,P0157,2025-06-06,2025-06-18,General Medicine,Emergency,95,Male,12,0,45
+A0146,P0146,2025-06-07,2025-06-14,General Medicine,Emergency,82,Female,7,0,45
+A0802,P0802,2025-06-07,2025-06-11,General Medicine,Elective,43,Female,4,0,45
+A0860,P0860,2025-06-07,2025-06-28,Orthopaedics,Emergency,53,Female,21,0,30
+A0382,P0382,2025-06-08,2025-06-10,Surgery,Elective,58,Female,2,0,40
+A0735,P0735,2025-06-08,2025-06-22,Cardiology,Emergency,61,Male,14,1,35
+A0435,P0435,2025-06-09,2025-06-16,Cardiology,Elective,53,Male,7,0,35
+A0040,P0040,2025-06-09,2025-06-17,Respiratory,Elective,36,Male,8,0,25
+A0578,P0578,2025-06-09,2025-06-11,Orthopaedics,Elective,75,Male,2,0,30
+A0217,P0217,2025-06-09,2025-06-20,Cardiology,Transfer,75,Female,11,0,35
+A0047,P0047,2025-06-10,2025-06-16,General Medicine,Elective,20,Male,6,0,45
+A0243,P0243,2025-06-10,2025-06-22,General Medicine,Emergency,60,Male,12,0,45
+A0391,P0391,2025-06-10,2025-06-12,Respiratory,Emergency,46,Female,2,0,25
+A0337,P0337,2025-06-10,2025-06-16,Cardiology,Emergency,52,Female,6,1,35
+A0645,P0645,2025-06-10,2025-06-23,Respiratory,Elective,52,Male,13,0,25
+A0205,P0205,2025-06-10,2025-06-19,Cardiology,Transfer,79,Female,9,0,35
+A0180,P0180,2025-06-11,2025-06-21,Respiratory,Elective,54,Other,10,0,25
+A0991,P0991,2025-06-11,2025-06-23,Respiratory,Emergency,48,Male,12,0,25
+A0845,P0845,2025-06-11,2025-06-23,Cardiology,Elective,64,Male,12,0,35
+A0846,P0846,2025-06-11,2025-06-15,Surgery,Elective,49,Male,4,0,40
+A0004,P0004,2025-06-12,2025-06-17,Respiratory,Emergency,66,Female,5,0,25
+A0507,P0507,2025-06-12,2025-06-14,General Medicine,Emergency,62,Female,2,0,45
+A0020,P0020,2025-06-13,2025-06-26,Respiratory,Emergency,88,Female,13,0,25
+A0730,P0730,2025-06-13,2025-06-22,Orthopaedics,Elective,67,Female,9,0,30
+A0189,P0189,2025-06-13,2025-06-24,Respiratory,Elective,54,Female,11,0,25
+A0274,P0274,2025-06-13,2025-07-01,Orthopaedics,Emergency,32,Male,18,0,30
+A0582,P0582,2025-06-13,2025-07-01,Orthopaedics,Emergency,69,Female,18,0,30
+A0465,P0465,2025-06-14,2025-06-26,Orthopaedics,Elective,57,Male,12,0,30
+A0644,P0644,2025-06-14,2025-06-24,General Medicine,Emergency,71,Female,10,0,45
+A0077,P0077,2025-06-14,2025-06-17,General Medicine,Elective,71,Male,3,0,45
+A0354,P0354,2025-06-14,2025-06-25,Orthopaedics,Emergency,57,Male,11,0,30
+A0716,P0716,2025-06-14,2025-06-19,Cardiology,Emergency,58,Female,5,0,35
+A0409,P0409,2025-06-14,2025-06-16,Cardiology,Emergency,51,Female,2,0,35
+A0527,P0527,2025-06-15,2025-06-20,Surgery,Emergency,61,Female,5,1,40
+A0976,P0976,2025-06-16,2025-06-26,Respiratory,Elective,40,Female,10,0,25
+A0454,P0454,2025-06-16,2025-06-20,Cardiology,Emergency,18,Female,4,0,35
+A0549,P0549,2025-06-16,2025-06-20,Surgery,Emergency,79,Female,4,0,40
+A0913,P0913,2025-06-17,2025-06-23,Surgery,Emergency,55,Female,6,0,40
+A0395,P0395,2025-06-17,2025-06-25,Cardiology,Elective,66,Male,8,0,35
+A0463,P0463,2025-06-17,2025-06-20,Surgery,Emergency,23,Male,3,0,40
+A0026,P0026,2025-06-17,2025-06-28,Cardiology,Emergency,43,Male,11,0,35
+A0980,P0980,2025-06-18,2025-06-22,Cardiology,Emergency,55,Male,4,1,35
+A0459,P0459,2025-06-18,2025-06-22,Surgery,Elective,52,Female,4,1,40
+A0456,P0456,2025-06-18,2025-06-22,Cardiology,Emergency,18,Female,4,0,35
+A0239,P0239,2025-06-18,2025-06-26,Cardiology,Elective,26,Male,8,0,35
+A0769,P0769,2025-06-19,2025-06-29,Cardiology,Elective,95,Female,10,0,35
+A0960,P0960,2025-06-19,2025-06-28,Orthopaedics,Emergency,18,Female,9,1,30
+A0844,P0844,2025-06-20,2025-06-22,General Medicine,Emergency,50,Female,2,0,45
+A0178,P0178,2025-06-20,2025-06-30,Surgery,Elective,75,Female,10,0,40
+A0686,P0686,2025-06-20,2025-06-26,General Medicine,Emergency,45,Male,6,0,45
+A0958,P0958,2025-06-22,2025-07-08,Orthopaedics,Emergency,46,Female,16,0,30
+A0416,P0416,2025-06-22,2025-06-29,General Medicine,Transfer,25,Male,7,0,45
+A0156,P0156,2025-06-23,2025-07-01,Respiratory,Elective,67,Female,8,0,25
+A0298,P0298,2025-06-23,2025-06-28,Surgery,Emergency,95,Male,5,0,40
+A0739,P0739,2025-06-24,2025-06-29,General Medicine,Emergency,54,Female,5,0,45
+A0540,P0540,2025-06-24,2025-06-30,Surgery,Emergency,95,Male,6,0,40
+A0664,P0664,2025-06-25,2025-06-30,Cardiology,Transfer,59,Female,5,0,35
+A0642,P0642,2025-06-25,2025-06-29,Surgery,Emergency,27,Female,4,0,40
+A0011,P0011,2025-06-25,2025-07-07,General Medicine,Elective,59,Male,12,0,45
+A0977,P0977,2025-06-25,2025-07-02,Orthopaedics,Elective,40,Male,7,0,30
+A0538,P0538,2025-06-26,2025-07-09,Cardiology,Elective,56,Female,13,0,35
+A0948,P0948,2025-06-26,2025-06-28,Surgery,Emergency,51,Male,2,0,40
+A0254,P0254,2025-06-27,2025-06-30,General Medicine,Emergency,55,Male,3,0,45
+A0597,P0597,2025-06-27,2025-07-10,Respiratory,Emergency,49,Female,13,0,25
+A0350,P0350,2025-06-28,2025-07-11,Cardiology,Emergency,75,Female,13,1,35
+A0685,P0685,2025-06-28,2025-07-06,Respiratory,Emergency,45,Female,8,1,25
+A0901,P0901,2025-06-29,2025-07-05,Orthopaedics,Emergency,86,Female,6,0,30
+A0715,P0715,2025-06-29,2025-07-05,Surgery,Elective,64,Male,6,0,40
+A0952,P0952,2025-06-29,2025-07-01,General Medicine,Emergency,86,Male,2,0,45
+A0251,P0251,2025-06-29,2025-07-13,Respiratory,Emergency,47,Female,14,0,25
+A0066,P0066,2025-06-30,2025-07-21,Orthopaedics,Emergency,77,Male,21,0,30
+A0313,P0313,2025-06-30,2025-07-09,General Medicine,Emergency,34,Female,9,0,45
+A0743,P0743,2025-07-01,2025-07-03,Surgery,Emergency,59,Female,2,0,40
+A0811,P0811,2025-07-01,2025-07-04,Cardiology,Emergency,65,Male,3,0,35
+A0959,P0959,2025-07-01,2025-07-12,Orthopaedics,Elective,69,Male,11,0,30
+A0876,P0876,2025-07-02,2025-07-10,Surgery,Elective,59,Female,8,0,40
+A0264,P0264,2025-07-02,2025-07-16,Cardiology,Emergency,92,Male,14,0,35
+A0133,P0133,2025-07-03,2025-07-18,Orthopaedics,Emergency,54,Male,15,0,30
+A0950,P0950,2025-07-03,2025-07-15,General Medicine,Transfer,48,Female,12,0,45
+A0432,P0432,2025-07-04,2025-07-09,Surgery,Elective,43,Female,5,0,40
+A0714,P0714,2025-07-04,2025-07-09,Surgery,Emergency,36,Female,5,0,40
+A0777,P0777,2025-07-04,2025-07-17,Respiratory,Emergency,57,Female,13,0,25
+A0477,P0477,2025-07-04,2025-07-05,General Medicine,Transfer,57,Male,1,0,45
+A0732,P0732,2025-07-04,2025-07-10,Cardiology,Emergency,41,Male,6,0,35
+A0489,P0489,2025-07-05,2025-07-15,Orthopaedics,Elective,42,Female,10,0,30
+A0609,P0609,2025-07-06,2025-07-20,Respiratory,Elective,67,Female,14,0,25
+A0518,P0518,2025-07-06,2025-07-08,Respiratory,Emergency,61,Female,2,0,25
+A0029,P0029,2025-07-06,2025-07-18,Cardiology,Elective,63,Female,12,0,35
+A0411,P0411,2025-07-07,2025-07-13,Respiratory,Emergency,73,Female,6,1,25
+A0539,P0539,2025-07-07,2025-07-11,Cardiology,Elective,48,Male,4,0,35
+A0310,P0310,2025-07-08,2025-07-21,Cardiology,Emergency,95,Male,13,0,35
+A0593,P0593,2025-07-08,2025-07-11,General Medicine,Elective,78,Female,3,0,45
+A0949,P0949,2025-07-08,2025-07-11,Surgery,Emergency,18,Female,3,0,40
+A0607,P0607,2025-07-08,2025-07-16,Surgery,Transfer,75,Female,8,0,40
+A0048,P0048,2025-07-08,2025-07-19,General Medicine,Elective,57,Male,11,0,45
+A0766,P0766,2025-07-09,2025-07-13,Cardiology,Elective,62,Female,4,0,35
+A0666,P0666,2025-07-09,2025-07-12,Respiratory,Elective,61,Male,3,0,25
+A0794,P0794,2025-07-09,2025-07-12,Cardiology,Emergency,18,Female,3,0,35
+A0336,P0336,2025-07-10,2025-07-12,Respiratory,Emergency,52,Female,2,0,25
+A0139,P0139,2025-07-10,2025-07-18,Surgery,Emergency,86,Male,8,0,40
+A0896,P0896,2025-07-10,2025-07-12,Surgery,Emergency,18,Female,2,0,40
+A0351,P0351,2025-07-10,2025-07-22,Respiratory,Transfer,22,Female,12,1,25
+A0924,P0924,2025-07-11,2025-07-21,Orthopaedics,Emergency,48,Female,10,0,30
+A0118,P0118,2025-07-11,2025-07-15,Respiratory,Transfer,76,Female,4,0,25
+A0821,P0821,2025-07-11,2025-07-21,Cardiology,Elective,80,Female,10,0,35
+A0137,P0137,2025-07-12,2025-07-22,Surgery,Emergency,63,Other,10,0,40
+A0775,P0775,2025-07-12,2025-07-22,Cardiology,Transfer,41,Female,10,0,35
+A0836,P0836,2025-07-12,2025-07-26,Orthopaedics,Elective,74,Female,14,0,30
+A0154,P0154,2025-07-12,2025-07-18,Orthopaedics,Emergency,59,Female,6,0,30
+A0119,P0119,2025-07-13,2025-07-22,General Medicine,Elective,18,Male,9,0,45
+A0343,P0343,2025-07-13,2025-07-17,Surgery,Elective,52,Male,4,0,40
+A0834,P0834,2025-07-13,2025-07-24,Respiratory,Elective,50,Male,11,0,25
+A0252,P0252,2025-07-15,2025-07-18,Surgery,Elective,18,Male,3,0,40
+A0335,P0335,2025-07-15,2025-07-29,Cardiology,Emergency,24,Male,14,0,35
+A0404,P0404,2025-07-15,2025-07-19,Cardiology,Elective,76,Male,4,1,35
+A0586,P0586,2025-07-16,2025-07-23,Respiratory,Transfer,40,Female,7,0,25
+A0031,P0031,2025-07-16,2025-07-30,Respiratory,Emergency,46,Male,14,0,25
+A0062,P0062,2025-07-18,2025-07-27,Orthopaedics,Emergency,18,Male,9,0,30
+A0426,P0426,2025-07-18,2025-07-27,Surgery,Emergency,62,Female,9,0,40
+A0634,P0634,2025-07-19,2025-07-27,General Medicine,Elective,72,Male,8,0,45
+A0604,P0604,2025-07-19,2025-07-21,Respiratory,Elective,64,Male,2,0,25
+A0436,P0436,2025-07-19,2025-07-30,General Medicine,Emergency,47,Male,11,0,45
+A0883,P0883,2025-07-19,2025-07-29,Surgery,Emergency,21,Female,10,0,40
+A0688,P0688,2025-07-19,2025-07-26,Surgery,Elective,74,Male,7,0,40
+A0798,P0798,2025-07-20,2025-07-27,Cardiology,Elective,62,Male,7,0,35
+A0402,P0402,2025-07-20,2025-07-26,Surgery,Emergency,38,Female,6,0,40
+A0656,P0656,2025-07-20,2025-07-26,General Medicine,Elective,53,Male,6,0,45
+A0647,P0647,2025-07-21,2025-07-28,Cardiology,Elective,83,Other,7,0,35
+A0580,P0580,2025-07-21,2025-07-27,General Medicine,Emergency,63,Male,6,0,45
+A0303,P0303,2025-07-21,2025-07-25,Orthopaedics,Emergency,46,Female,4,0,30
+A0892,P0892,2025-07-21,2025-07-29,Surgery,Elective,69,Male,8,0,40
+A0857,P0857,2025-07-21,2025-07-26,Respiratory,Emergency,52,Male,5,0,25
+A0199,P0199,2025-07-22,2025-08-02,Cardiology,Transfer,71,Female,11,1,35
+A0247,P0247,2025-07-23,2025-07-25,Respiratory,Transfer,49,Male,2,0,25
+A0737,P0737,2025-07-23,2025-08-02,General Medicine,Emergency,54,Male,10,0,45
+A0530,P0530,2025-07-24,2025-07-28,General Medicine,Transfer,33,Female,4,0,45
+A0626,P0626,2025-07-24,2025-07-27,General Medicine,Elective,71,Female,3,0,45
+A0561,P0561,2025-07-24,2025-08-01,Cardiology,Emergency,58,Male,8,0,35
+A0719,P0719,2025-07-25,2025-07-30,Respiratory,Elective,68,Male,5,0,25
+A0679,P0679,2025-07-25,2025-07-31,Cardiology,Elective,63,Male,6,0,35
+A0729,P0729,2025-07-25,2025-08-02,Orthopaedics,Elective,94,Male,8,0,30
+A0123,P0123,2025-07-26,2025-08-07,Cardiology,Elective,67,Female,12,0,35
+A0753,P0753,2025-07-26,2025-07-30,General Medicine,Emergency,81,Female,4,0,45
+A0037,P0037,2025-07-26,2025-08-04,Cardiology,Elective,63,Male,9,0,35
+A0548,P0548,2025-07-27,2025-08-07,Cardiology,Elective,38,Female,11,0,35
+A0345,P0345,2025-07-27,2025-07-28,Surgery,Elective,59,Male,1,0,40
+A0464,P0464,2025-07-27,2025-07-28,General Medicine,Emergency,78,Male,1,0,45
+A0190,P0190,2025-07-27,2025-07-29,General Medicine,Elective,45,Male,2,0,45
+A0560,P0560,2025-07-28,2025-08-18,Orthopaedics,Emergency,66,Male,21,0,30
+A0235,P0235,2025-07-28,2025-07-30,Surgery,Emergency,35,Female,2,0,40
+A0065,P0065,2025-07-28,2025-08-08,Respiratory,Elective,50,Female,11,0,25
+A0947,P0947,2025-07-28,2025-08-06,Respiratory,Emergency,63,Female,9,0,25
+A0966,P0966,2025-07-29,2025-08-03,Orthopaedics,Transfer,78,Male,5,0,30
+A0676,P0676,2025-07-30,2025-08-08,General Medicine,Elective,51,Female,9,1,45
+A0445,P0445,2025-07-31,2025-08-10,General Medicine,Emergency,69,Female,10,0,45
+A0973,P0973,2025-07-31,2025-08-06,Cardiology,Elective,39,Male,6,0,35
+A0614,P0614,2025-07-31,2025-08-08,Surgery,Elective,53,Female,8,0,40
+A0414,P0414,2025-08-01,2025-08-06,Surgery,Elective,36,Male,5,0,40
+A0024,P0024,2025-08-01,2025-08-07,Surgery,Elective,63,Female,6,0,40
+A0692,P0692,2025-08-03,2025-08-06,Surgery,Elective,71,Female,3,0,40
+A0213,P0213,2025-08-03,2025-08-08,Cardiology,Transfer,60,Male,5,0,35
+A0183,P0183,2025-08-03,2025-08-19,Orthopaedics,Emergency,18,Male,16,0,30
+A0124,P0124,2025-08-04,2025-08-07,General Medicine,Emergency,45,Female,3,0,45
+A0971,P0971,2025-08-05,2025-08-12,General Medicine,Elective,30,Male,7,0,45
+A0144,P0144,2025-08-05,2025-08-22,Orthopaedics,Emergency,32,Male,17,0,30
+A0864,P0864,2025-08-05,2025-08-23,Orthopaedics,Emergency,58,Male,18,0,30
+A0494,P0494,2025-08-05,2025-08-12,General Medicine,Emergency,46,Female,7,0,45
+A0027,P0027,2025-08-06,2025-08-27,Orthopaedics,Elective,73,Male,21,0,30
+A0393,P0393,2025-08-07,2025-08-18,Orthopaedics,Elective,52,Male,11,0,30
+A0904,P0904,2025-08-07,2025-08-09,Orthopaedics,Emergency,66,Male,2,0,30
+A0927,P0927,2025-08-07,2025-08-15,Cardiology,Emergency,29,Female,8,0,35
+A0629,P0629,2025-08-07,2025-08-25,Orthopaedics,Emergency,46,Other,18,0,30
+A0508,P0508,2025-08-08,2025-08-14,Surgery,Emergency,56,Male,6,0,40
+A0417,P0417,2025-08-08,2025-08-19,Cardiology,Elective,71,Male,11,0,35
+A0825,P0825,2025-08-08,2025-08-17,Surgery,Elective,66,Female,9,0,40
+A0226,P0226,2025-08-08,2025-08-17,Surgery,Emergency,69,Male,9,0,40
+A0726,P0726,2025-08-08,2025-08-12,Cardiology,Elective,58,Female,4,0,35
+A0917,P0917,2025-08-08,2025-08-12,Cardiology,Emergency,67,Male,4,1,35
+A0128,P0128,2025-08-10,2025-08-13,Cardiology,Emergency,74,Male,3,0,35
+A0179,P0179,2025-08-10,2025-08-14,Surgery,Emergency,58,Male,4,0,40
+A0721,P0721,2025-08-10,2025-08-26,Orthopaedics,Emergency,95,Female,16,0,30
+A0898,P0898,2025-08-10,2025-08-16,General Medicine,Emergency,63,Female,6,0,45
+A0829,P0829,2025-08-10,2025-08-14,Surgery,Elective,75,Female,4,0,40
+A0907,P0907,2025-08-10,2025-08-12,Orthopaedics,Emergency,78,Male,2,0,30
+A0359,P0359,2025-08-10,2025-08-27,Orthopaedics,Emergency,66,Female,17,0,30
+A0996,P0996,2025-08-12,2025-08-19,General Medicine,Emergency,59,Female,7,0,45
+A0231,P0231,2025-08-12,2025-08-16,Cardiology,Emergency,48,Female,4,0,35
+A0158,P0158,2025-08-12,2025-08-23,Respiratory,Elective,26,Female,11,0,25
+A0010,P0010,2025-08-12,2025-08-29,Orthopaedics,Emergency,26,Male,17,0,30
+A0758,P0758,2025-08-13,2025-08-18,Surgery,Elective,56,Male,5,0,40
+A0568,P0568,2025-08-13,2025-08-21,Cardiology,Emergency,18,Female,8,0,35
+A0185,P0185,2025-08-13,2025-08-23,Surgery,Emergency,31,Female,10,0,40
+A0689,P0689,2025-08-14,2025-08-21,Surgery,Emergency,51,Male,7,0,40
+A0970,P0970,2025-08-14,2025-08-19,General Medicine,Emergency,90,Male,5,0,45
+A0992,P0992,2025-08-14,2025-08-19,Surgery,Emergency,50,Male,5,0,40
+A0437,P0437,2025-08-15,2025-08-18,Cardiology,Emergency,30,Female,3,0,35
+A0448,P0448,2025-08-17,2025-08-19,Respiratory,Emergency,60,Male,2,0,25
+A0184,P0184,2025-08-17,2025-08-21,General Medicine,Emergency,69,Female,4,0,45
+A0072,P0072,2025-08-18,2025-08-22,General Medicine,Elective,63,Female,4,0,45
+A0015,P0015,2025-08-18,2025-08-25,General Medicine,Elective,54,Male,7,0,45
+A0986,P0986,2025-08-18,2025-08-26,Surgery,Elective,95,Male,8,0,40
+A0361,P0361,2025-08-18,2025-08-23,Surgery,Transfer,20,Female,5,0,40
+A0754,P0754,2025-08-19,2025-08-25,Orthopaedics,Elective,90,Male,6,0,30
+A0905,P0905,2025-08-19,2025-08-20,Surgery,Emergency,95,Female,1,0,40
+A0324,P0324,2025-08-19,2025-08-23,Orthopaedics,Emergency,40,Female,4,0,30
+A0481,P0481,2025-08-19,2025-08-29,General Medicine,Emergency,35,Male,10,0,45
+A0258,P0258,2025-08-20,2025-08-28,Cardiology,Transfer,48,Male,8,1,35
+A0930,P0930,2025-08-20,2025-09-01,Respiratory,Transfer,57,Female,12,0,25
+A0551,P0551,2025-08-20,2025-08-24,Orthopaedics,Emergency,35,Female,4,1,30
+A0380,P0380,2025-08-20,2025-08-26,Respiratory,Elective,41,Male,6,0,25
+A0086,P0086,2025-08-21,2025-09-02,Cardiology,Emergency,53,Male,12,1,35
+A0396,P0396,2025-08-21,2025-08-27,Orthopaedics,Elective,45,Male,6,0,30
+A0619,P0619,2025-08-21,2025-08-27,Cardiology,Emergency,19,Female,6,0,35
+A0195,P0195,2025-08-21,2025-08-28,Cardiology,Emergency,53,Female,7,0,35
+A0050,P0050,2025-08-22,2025-08-25,Cardiology,Emergency,60,Male,3,0,35
+A0771,P0771,2025-08-22,2025-08-31,General Medicine,Elective,66,Female,9,0,45
+A0584,P0584,2025-08-22,2025-08-31,General Medicine,Elective,44,Female,9,0,45
+A0897,P0897,2025-08-22,2025-08-23,General Medicine,Emergency,60,Male,1,1,45
+A0023,P0023,2025-08-22,2025-08-23,Surgery,Emergency,60,Male,1,0,40
+A0022,P0022,2025-08-22,2025-08-31,General Medicine,Elective,68,Male,9,0,45
+A0088,P0088,2025-08-23,2025-09-08,Orthopaedics,Emergency,43,Male,16,0,30
+A1000,P1000,2025-08-23,2025-09-01,General Medicine,Emergency,23,Male,9,0,45
+A0242,P0242,2025-08-23,2025-08-30,Surgery,Emergency,49,Male,7,0,40
+A0877,P0877,2025-08-24,2025-09-01,General Medicine,Emergency,95,Female,8,1,45
+A0084,P0084,2025-08-25,2025-09-05,Cardiology,Elective,56,Female,11,0,35
+A0616,P0616,2025-08-25,2025-08-30,Respiratory,Transfer,34,Male,5,0,25
+A0102,P0102,2025-08-25,2025-08-29,Respiratory,Elective,60,Female,4,1,25
+A0722,P0722,2025-08-25,2025-09-01,General Medicine,Emergency,62,Female,7,1,45
+A0563,P0563,2025-08-25,2025-08-28,Surgery,Elective,60,Female,3,1,40
+A0659,P0659,2025-08-26,2025-09-10,Orthopaedics,Transfer,61,Male,15,0,30
+A0280,P0280,2025-08-26,2025-08-28,Surgery,Emergency,60,Other,2,0,40
+A0817,P0817,2025-08-27,2025-09-04,Surgery,Emergency,34,Male,8,0,40
+A0112,P0112,2025-08-27,2025-09-03,General Medicine,Elective,54,Female,7,0,45
+A0932,P0932,2025-08-27,2025-09-07,General Medicine,Elective,70,Female,11,0,45
+A0438,P0438,2025-08-28,2025-09-05,Orthopaedics,Transfer,66,Male,8,0,30
+A0632,P0632,2025-08-29,2025-09-08,Surgery,Emergency,69,Male,10,0,40
+A0034,P0034,2025-08-29,2025-09-08,General Medicine,Transfer,38,Female,10,0,45
+A0468,P0468,2025-08-29,2025-09-05,Surgery,Emergency,39,Female,7,0,40
+A0285,P0285,2025-08-30,2025-09-09,Orthopaedics,Emergency,70,Male,10,0,30
+A0267,P0267,2025-08-30,2025-09-02,General Medicine,Emergency,41,Female,3,1,45
+A0256,P0256,2025-08-31,2025-09-02,Respiratory,Elective,60,Other,2,0,25
+A0136,P0136,2025-08-31,2025-09-12,Cardiology,Elective,66,Male,12,0,35
+A0718,P0718,2025-09-02,2025-09-13,Cardiology,Emergency,67,Female,11,1,35
+A0517,P0517,2025-09-02,2025-09-10,General Medicine,Elective,23,Male,8,0,45
+A0075,P0075,2025-09-04,2025-09-12,Cardiology,Elective,94,Female,8,1,35
+A0181,P0181,2025-09-05,2025-09-09,Surgery,Elective,31,Male,4,0,40
+A0501,P0501,2025-09-05,2025-09-09,Respiratory,Elective,60,Female,4,0,25
+A0211,P0211,2025-09-05,2025-09-15,Respiratory,Elective,56,Female,10,0,25
+A0375,P0375,2025-09-05,2025-09-19,Cardiology,Transfer,68,Female,14,0,35
+A0141,P0141,2025-09-06,2025-09-21,Orthopaedics,Emergency,57,Female,15,0,30
+A0120,P0120,2025-09-06,2025-09-12,Respiratory,Emergency,64,Male,6,0,25
+A0155,P0155,2025-09-07,2025-09-20,Cardiology,Emergency,45,Male,13,0,35
+A0842,P0842,2025-09-07,2025-09-14,Surgery,Elective,41,Female,7,0,40
+A0774,P0774,2025-09-07,2025-09-12,Surgery,Emergency,86,Female,5,0,40
+A0707,P0707,2025-09-07,2025-09-11,Surgery,Emergency,95,Female,4,0,40
+A0820,P0820,2025-09-08,2025-09-19,General Medicine,Elective,22,Female,11,0,45
+A0799,P0799,2025-09-08,2025-09-21,Respiratory,Emergency,77,Male,13,0,25
+A0408,P0408,2025-09-09,2025-09-15,Surgery,Elective,70,Female,6,0,40
+A0245,P0245,2025-09-09,2025-09-22,Respiratory,Transfer,62,Male,13,0,25
+A0295,P0295,2025-09-10,2025-09-19,Surgery,Transfer,77,Female,9,0,40
+A0055,P0055,2025-09-10,2025-09-14,Respiratory,Elective,27,Male,4,0,25
+A0353,P0353,2025-09-10,2025-09-12,Orthopaedics,Elective,62,Female,2,0,30
+A0941,P0941,2025-09-11,2025-09-14,General Medicine,Elective,49,Other,3,0,45
+A0981,P0981,2025-09-11,2025-09-21,Surgery,Emergency,59,Female,10,0,40
+A0019,P0019,2025-09-12,2025-09-22,Surgery,Elective,50,Male,10,0,40
+A0969,P0969,2025-09-12,2025-10-03,Orthopaedics,Elective,57,Male,21,0,30
+A0131,P0131,2025-09-12,2025-09-21,Cardiology,Emergency,33,Female,9,0,35
+A0985,P0985,2025-09-12,2025-09-22,Cardiology,Elective,72,Female,10,1,35
+A0064,P0064,2025-09-12,2025-09-15,Surgery,Emergency,54,Male,3,0,40
+A0938,P0938,2025-09-13,2025-09-19,Cardiology,Transfer,54,Male,6,0,35
+A0793,P0793,2025-09-13,2025-09-23,General Medicine,Elective,70,Female,10,0,45
+A0598,P0598,2025-09-13,2025-09-21,Respiratory,Elective,25,Female,8,0,25
+A0855,P0855,2025-09-14,2025-09-19,General Medicine,Emergency,66,Female,5,0,45
+A0067,P0067,2025-09-14,2025-09-20,Orthopaedics,Elective,79,Female,6,0,30
+A0859,P0859,2025-09-14,2025-09-22,General Medicine,Elective,95,Male,8,0,45
+A0018,P0018,2025-09-15,2025-09-27,Cardiology,Emergency,31,Male,12,0,35
+A0268,P0268,2025-09-15,2025-09-19,Cardiology,Elective,48,Female,4,0,35
+A0691,P0691,2025-09-16,2025-09-23,General Medicine,Elective,56,Male,7,0,45
+A0573,P0573,2025-09-16,2025-09-29,Orthopaedics,Elective,69,Female,13,0,30
+A0709,P0709,2025-09-16,2025-09-19,General Medicine,Emergency,44,Male,3,0,45
+A0965,P0965,2025-09-17,2025-09-27,Surgery,Elective,59,Male,10,0,40
+A0087,P0087,2025-09-17,2025-09-25,Respiratory,Emergency,25,Female,8,0,25
+A0057,P0057,2025-09-18,2025-09-28,Orthopaedics,Elective,45,Female,10,0,30
+A0400,P0400,2025-09-18,2025-09-29,General Medicine,Emergency,32,Male,11,0,45
+A0344,P0344,2025-09-19,2025-09-27,Orthopaedics,Emergency,50,Female,8,0,30
+A0058,P0058,2025-09-19,2025-10-10,Orthopaedics,Emergency,81,Male,21,0,30
+A0115,P0115,2025-09-20,2025-09-23,Cardiology,Elective,31,Female,3,1,35
+A0638,P0638,2025-09-21,2025-10-01,Respiratory,Elective,43,Male,10,0,25
+A0125,P0125,2025-09-21,2025-09-26,Cardiology,Elective,55,Male,5,0,35
+A0172,P0172,2025-09-21,2025-09-30,Orthopaedics,Emergency,43,Male,9,0,30
+A0325,P0325,2025-09-22,2025-09-23,Surgery,Elective,70,Female,1,0,40
+A0987,P0987,2025-09-22,2025-10-01,General Medicine,Emergency,51,Female,9,0,45
+A0403,P0403,2025-09-22,2025-09-23,Surgery,Elective,83,Female,1,0,40
+A0043,P0043,2025-09-22,2025-09-25,Respiratory,Elective,81,Female,3,0,25
+A0352,P0352,2025-09-23,2025-10-04,Cardiology,Emergency,22,Female,11,1,35
+A0294,P0294,2025-09-23,2025-10-03,Cardiology,Elective,47,Male,10,0,35
+A0049,P0049,2025-09-23,2025-10-04,Respiratory,Transfer,93,Male,11,0,25
+A0099,P0099,2025-09-23,2025-10-06,Cardiology,Elective,72,Female,13,0,35
+A0044,P0044,2025-09-23,2025-09-25,General Medicine,Transfer,63,Female,2,0,45
+A0362,P0362,2025-09-24,2025-10-01,Cardiology,Emergency,71,Female,7,0,35
+A0503,P0503,2025-09-24,2025-10-01,Surgery,Emergency,53,Male,7,0,40
+A0348,P0348,2025-09-24,2025-09-30,General Medicine,Emergency,57,Male,6,0,45
+A0606,P0606,2025-09-25,2025-09-28,Surgery,Elective,54,Female,3,0,40
+A0514,P0514,2025-09-25,2025-10-03,General Medicine,Elective,88,Male,8,0,45
+A0429,P0429,2025-09-25,2025-09-27,Cardiology,Emergency,29,Male,2,0,35
+A0605,P0605,2025-09-26,2025-09-29,Surgery,Emergency,52,Female,3,0,40
+A0365,P0365,2025-09-26,2025-10-03,Respiratory,Emergency,42,Male,7,0,25
+A0422,P0422,2025-09-26,2025-09-28,Cardiology,Emergency,83,Female,2,0,35
+A0783,P0783,2025-09-27,2025-10-18,Orthopaedics,Emergency,32,Male,21,0,30
+A0176,P0176,2025-09-27,2025-10-10,Cardiology,Emergency,77,Male,13,0,35
+A0943,P0943,2025-09-28,2025-10-02,Cardiology,Emergency,63,Male,4,0,35
+A0281,P0281,2025-09-28,2025-10-08,Cardiology,Elective,51,Male,10,0,35
+A0843,P0843,2025-09-28,2025-10-12,Orthopaedics,Transfer,18,Male,14,0,30
+A0174,P0174,2025-09-28,2025-10-05,Surgery,Transfer,57,Male,7,0,40
+A0107,P0107,2025-09-29,2025-10-02,General Medicine,Elective,37,Male,3,0,45
+A0937,P0937,2025-09-29,2025-10-06,Surgery,Elective,50,Male,7,0,40
+A0995,P0995,2025-09-30,2025-10-07,Surgery,Elective,50,Male,7,0,40
+A0922,P0922,2025-09-30,2025-10-06,Surgery,Elective,72,Male,6,0,40
+A0121,P0121,2025-09-30,2025-10-10,Orthopaedics,Elective,79,Male,10,0,30
+A0447,P0447,2025-10-01,2025-10-03,Surgery,Emergency,58,Male,2,0,40
+A0575,P0575,2025-10-01,2025-10-03,Surgery,Emergency,60,Male,2,0,40
+A0212,P0212,2025-10-02,2025-10-14,Orthopaedics,Elective,29,Male,12,0,30
+A0662,P0662,2025-10-02,2025-10-06,Surgery,Elective,58,Female,4,0,40
+A0320,P0320,2025-10-02,2025-10-05,Surgery,Elective,84,Male,3,0,40
+A0096,P0096,2025-10-03,2025-10-08,Respiratory,Emergency,46,Female,5,0,25
+A0449,P0449,2025-10-03,2025-10-09,Cardiology,Elective,49,Female,6,0,35
+A0988,P0988,2025-10-04,2025-10-14,Cardiology,Elective,49,Male,10,0,35
+A0603,P0603,2025-10-04,2025-10-05,Surgery,Elective,62,Female,1,0,40
+A0858,P0858,2025-10-04,2025-10-10,Surgery,Emergency,65,Female,6,0,40
+A0009,P0009,2025-10-06,2025-10-16,Cardiology,Emergency,32,Female,10,1,35
+A0284,P0284,2025-10-06,2025-10-17,General Medicine,Elective,34,Female,11,0,45
+A0648,P0648,2025-10-06,2025-10-08,Orthopaedics,Emergency,39,Male,2,0,30
+A0725,P0725,2025-10-07,2025-10-19,Cardiology,Elective,26,Female,12,1,35
+A0236,P0236,2025-10-07,2025-10-12,Surgery,Emergency,65,Female,5,0,40
+A0801,P0801,2025-10-08,2025-10-21,Respiratory,Emergency,18,Female,13,0,25
+A0809,P0809,2025-10-08,2025-10-21,Orthopaedics,Elective,24,Male,13,0,30
+A0671,P0671,2025-10-08,2025-10-19,Cardiology,Transfer,59,Female,11,0,35
+A0702,P0702,2025-10-09,2025-10-17,General Medicine,Emergency,41,Male,8,0,45
+A0547,P0547,2025-10-09,2025-10-18,General Medicine,Transfer,56,Male,9,1,45
+A0832,P0832,2025-10-09,2025-10-16,Orthopaedics,Transfer,78,Male,7,0,30
+A0257,P0257,2025-10-09,2025-10-10,Surgery,Transfer,47,Female,1,1,40
+A0899,P0899,2025-10-09,2025-10-18,Cardiology,Elective,79,Male,9,0,35
+A0206,P0206,2025-10-10,2025-10-12,General Medicine,Elective,45,Male,2,0,45
+A0005,P0005,2025-10-10,2025-10-20,Cardiology,Elective,75,Male,10,0,35
+A0557,P0557,2025-10-10,2025-10-20,General Medicine,Emergency,57,Female,10,0,45
+A0296,P0296,2025-10-11,2025-10-21,Surgery,Elective,69,Female,10,0,40
+A0497,P0497,2025-10-11,2025-10-17,General Medicine,Emergency,74,Female,6,0,45
+A0535,P0535,2025-10-11,2025-10-21,Cardiology,Emergency,59,Male,10,0,35
+A0571,P0571,2025-10-11,2025-10-18,General Medicine,Elective,81,Male,7,0,45
+A0902,P0902,2025-10-11,2025-10-14,General Medicine,Elective,40,Female,3,0,45
+A0983,P0983,2025-10-11,2025-10-21,Respiratory,Elective,40,Male,10,0,25
+A0567,P0567,2025-10-11,2025-10-16,Surgery,Emergency,68,Female,5,0,40
+A0093,P0093,2025-10-12,2025-10-20,General Medicine,Emergency,47,Male,8,0,45
+A0532,P0532,2025-10-13,2025-10-23,Respiratory,Emergency,67,Male,10,0,25
+A0545,P0545,2025-10-13,2025-10-17,Cardiology,Emergency,32,Female,4,0,35
+A0748,P0748,2025-10-14,2025-10-23,General Medicine,Elective,65,Male,9,1,45
+A0161,P0161,2025-10-14,2025-10-21,Cardiology,Elective,68,Male,7,0,35
+A0935,P0935,2025-10-14,2025-10-22,Surgery,Elective,42,Female,8,0,40
+A0684,P0684,2025-10-15,2025-11-04,Orthopaedics,Elective,65,Female,20,0,30
+A0159,P0159,2025-10-15,2025-10-17,Respiratory,Emergency,63,Female,2,0,25
+A0196,P0196,2025-10-16,2025-10-21,Cardiology,Elective,29,Male,5,0,35
+A0338,P0338,2025-10-17,2025-10-28,Respiratory,Emergency,55,Female,11,0,25
+A0873,P0873,2025-10-17,2025-10-23,Surgery,Emergency,62,Male,6,0,40
+A0288,P0288,2025-10-18,2025-10-20,General Medicine,Emergency,63,Female,2,0,45
+A0516,P0516,2025-10-18,2025-10-25,Cardiology,Transfer,71,Female,7,0,35
+A0984,P0984,2025-10-19,2025-10-29,Orthopaedics,Elective,71,Male,10,0,30
+A0326,P0326,2025-10-19,2025-10-22,Respiratory,Emergency,79,Female,3,0,25
+A0372,P0372,2025-10-19,2025-10-29,General Medicine,Emergency,59,Female,10,0,45
+A0945,P0945,2025-10-19,2025-10-27,General Medicine,Emergency,42,Female,8,0,45
+A0334,P0334,2025-10-19,2025-10-29,Surgery,Elective,52,Female,10,0,40
+A0081,P0081,2025-10-20,2025-10-26,Respiratory,Emergency,53,Female,6,1,25
+A0610,P0610,2025-10-20,2025-10-27,General Medicine,Emergency,54,Female,7,0,45
+A0424,P0424,2025-10-20,2025-10-26,Cardiology,Elective,59,Female,6,0,35
+A0406,P0406,2025-10-21,2025-10-25,Surgery,Emergency,60,Male,4,0,40
+A0822,P0822,2025-10-21,2025-11-01,Orthopaedics,Emergency,58,Female,11,0,30
+A0455,P0455,2025-10-21,2025-10-23,Cardiology,Emergency,79,Male,2,0,35
+A0246,P0246,2025-10-22,2025-10-26,Surgery,Emergency,92,Male,4,0,40
+A0286,P0286,2025-10-22,2025-11-02,General Medicine,Emergency,44,Male,11,0,45
+A0863,P0863,2025-10-23,2025-10-29,Surgery,Elective,78,Female,6,0,40
+A0790,P0790,2025-10-23,2025-11-02,Respiratory,Emergency,78,Other,10,0,25
+A0784,P0784,2025-10-24,2025-11-02,Respiratory,Elective,74,Female,9,1,25
+A0704,P0704,2025-10-24,2025-10-26,Surgery,Emergency,69,Female,2,1,40
+A0457,P0457,2025-10-25,2025-10-30,Surgery,Transfer,46,Female,5,0,40
+A0208,P0208,2025-10-25,2025-11-03,Respiratory,Elective,58,Male,9,0,25
+A0451,P0451,2025-10-25,2025-10-30,Cardiology,Emergency,43,Female,5,0,35
+A0826,P0826,2025-10-26,2025-10-30,Cardiology,Elective,64,Male,4,0,35
+A0168,P0168,2025-10-26,2025-10-28,Surgery,Emergency,86,Male,2,0,40
+A0439,P0439,2025-10-26,2025-11-05,Respiratory,Transfer,49,Female,10,0,25
+A0149,P0149,2025-10-27,2025-10-28,General Medicine,Elective,54,Female,1,0,45
+A0036,P0036,2025-10-27,2025-11-02,Cardiology,Elective,38,Female,6,1,35
+A0621,P0621,2025-10-27,2025-11-06,Surgery,Elective,65,Male,10,0,40
+A0919,P0919,2025-10-28,2025-11-06,General Medicine,Elective,58,Other,9,0,45
+A0512,P0512,2025-10-29,2025-11-06,Surgery,Transfer,52,Female,8,0,40
+A0640,P0640,2025-10-29,2025-11-06,Surgery,Elective,85,Female,8,0,40
+A0655,P0655,2025-10-29,2025-11-03,Surgery,Elective,66,Female,5,0,40
+A0673,P0673,2025-10-29,2025-10-30,Surgery,Emergency,51,Male,1,0,40
+A0319,P0319,2025-10-29,2025-11-09,General Medicine,Emergency,37,Female,11,0,45
+A0150,P0150,2025-10-30,2025-11-09,Cardiology,Elective,51,Female,10,0,35
+A0377,P0377,2025-10-30,2025-11-07,Surgery,Emergency,61,Female,8,0,40
+A0672,P0672,2025-10-30,2025-11-16,Orthopaedics,Elective,95,Female,17,0,30
+A0994,P0994,2025-10-31,2025-11-03,General Medicine,Emergency,43,Male,3,0,45
+A0153,P0153,2025-10-31,2025-11-13,Cardiology,Emergency,57,Male,13,0,35
+A0098,P0098,2025-11-01,2025-11-06,Cardiology,Emergency,71,Male,5,0,35
+A0482,P0482,2025-11-01,2025-11-13,General Medicine,Emergency,59,Female,12,0,45
+A0332,P0332,2025-11-01,2025-11-12,General Medicine,Elective,57,Male,11,0,45
+A0869,P0869,2025-11-01,2025-11-13,Cardiology,Emergency,61,Male,12,0,35
+A0198,P0198,2025-11-01,2025-11-08,Surgery,Elective,26,Female,7,0,40
+A0847,P0847,2025-11-02,2025-11-13,General Medicine,Emergency,92,Female,11,0,45
+A0903,P0903,2025-11-02,2025-11-08,Cardiology,Elective,51,Male,6,0,35
+A0601,P0601,2025-11-02,2025-11-17,Orthopaedics,Elective,31,Female,15,0,30
+A0906,P0906,2025-11-02,2025-11-08,Respiratory,Elective,84,Male,6,0,25
+A0558,P0558,2025-11-03,2025-11-10,Orthopaedics,Elective,46,Male,7,0,30
+A0818,P0818,2025-11-04,2025-11-11,Orthopaedics,Transfer,91,Female,7,0,30
+A0105,P0105,2025-11-05,2025-11-15,Surgery,Emergency,41,Male,10,0,40
+A0756,P0756,2025-11-05,2025-11-09,General Medicine,Elective,58,Female,4,0,45
+A0879,P0879,2025-11-05,2025-11-18,Respiratory,Elective,76,Male,13,0,25
+A0797,P0797,2025-11-05,2025-11-07,Cardiology,Elective,63,Male,2,0,35
+A0390,P0390,2025-11-05,2025-11-07,Surgery,Elective,69,Other,2,0,40
+A0710,P0710,2025-11-06,2025-11-16,Orthopaedics,Emergency,46,Male,10,0,30
+A0386,P0386,2025-11-06,2025-11-07,Surgery,Emergency,21,Female,1,0,40
+A0142,P0142,2025-11-06,2025-11-21,Orthopaedics,Emergency,78,Male,15,0,30
+A0001,P0001,2025-11-07,2025-11-13,Surgery,Transfer,75,Female,6,0,40
+A0678,P0678,2025-11-07,2025-11-25,Orthopaedics,Elective,73,Female,18,0,30
+A0227,P0227,2025-11-07,2025-11-20,Cardiology,Emergency,48,Female,13,0,35
+A0304,P0304,2025-11-08,2025-11-18,Orthopaedics,Emergency,38,Male,10,1,30
+A0652,P0652,2025-11-08,2025-11-10,Surgery,Emergency,66,Male,2,0,40
+A0651,P0651,2025-11-08,2025-11-18,General Medicine,Elective,65,Male,10,0,45
+A0701,P0701,2025-11-08,2025-11-19,General Medicine,Elective,48,Female,11,0,45
+A0757,P0757,2025-11-09,2025-11-15,General Medicine,Transfer,58,Male,6,0,45
+A0240,P0240,2025-11-10,2025-11-15,Cardiology,Elective,61,Female,5,0,35
+A0091,P0091,2025-11-11,2025-11-17,Cardiology,Transfer,29,Female,6,0,35
+A0498,P0498,2025-11-11,2025-11-24,Respiratory,Emergency,36,Male,13,0,25
+A0452,P0452,2025-11-12,2025-11-19,Surgery,Emergency,67,Male,7,0,40
+A0042,P0042,2025-11-12,2025-11-18,Surgery,Elective,46,Male,6,0,40
+A0471,P0471,2025-11-12,2025-11-24,General Medicine,Emergency,27,Female,12,1,45
+A0446,P0446,2025-11-13,2025-11-23,Respiratory,Emergency,37,Male,10,0,25
+A0061,P0061,2025-11-13,2025-11-16,Respiratory,Emergency,35,Male,3,1,25
+A0300,P0300,2025-11-13,2025-11-16,Respiratory,Emergency,59,Female,3,0,25
+A0978,P0978,2025-11-14,2025-11-24,General Medicine,Elective,62,Female,10,0,45
+A0838,P0838,2025-11-15,2025-11-23,Surgery,Emergency,44,Female,8,0,40
+A0939,P0939,2025-11-16,2025-11-24,Surgery,Elective,46,Female,8,0,40
+A0989,P0989,2025-11-16,2025-11-27,General Medicine,Elective,71,Female,11,0,45
+A0778,P0778,2025-11-16,2025-11-20,Cardiology,Emergency,56,Male,4,0,35
+A0287,P0287,2025-11-17,2025-11-20,Cardiology,Emergency,47,Other,3,0,35
+A0068,P0068,2025-11-18,2025-11-22,General Medicine,Elective,54,Male,4,0,45
+A0693,P0693,2025-11-19,2025-11-29,General Medicine,Emergency,42,Female,10,1,45
+A0785,P0785,2025-11-19,2025-11-23,Surgery,Elective,66,Female,4,0,40
+A0114,P0114,2025-11-19,2025-11-27,Orthopaedics,Elective,57,Female,8,0,30
+A0164,P0164,2025-11-20,2025-12-04,Cardiology,Elective,79,Male,14,0,35
+A0633,P0633,2025-11-20,2025-11-24,Cardiology,Emergency,60,Male,4,0,35
+A0113,P0113,2025-11-20,2025-11-27,General Medicine,Elective,64,Male,7,0,45
+A0894,P0894,2025-11-20,2025-11-24,Cardiology,Emergency,61,Female,4,0,35
+A0101,P0101,2025-11-20,2025-11-21,Surgery,Elective,50,Female,1,0,40
+A0305,P0305,2025-11-21,2025-11-28,Surgery,Elective,39,Female,7,0,40
+A0383,P0383,2025-11-21,2025-11-30,Surgery,Emergency,73,Male,9,0,40
+A0796,P0796,2025-11-21,2025-11-27,General Medicine,Elective,36,Female,6,0,45
+A0531,P0531,2025-11-21,2025-12-03,Respiratory,Elective,65,Male,12,0,25
+A0014,P0014,2025-11-23,2025-11-24,Surgery,Emergency,18,Male,1,0,40
+A0961,P0961,2025-11-23,2025-12-08,Orthopaedics,Elective,24,Male,15,1,30
+A0831,P0831,2025-11-23,2025-11-29,Respiratory,Elective,66,Male,6,0,25
+A0625,P0625,2025-11-23,2025-12-02,Surgery,Elective,76,Male,9,0,40
+A0533,P0533,2025-11-24,2025-12-01,General Medicine,Emergency,62,Female,7,1,45
+A0166,P0166,2025-11-24,2025-11-30,General Medicine,Emergency,78,Female,6,0,45
+A0624,P0624,2025-11-24,2025-12-04,Orthopaedics,Elective,60,Female,10,0,30
+A0493,P0493,2025-11-25,2025-12-01,Respiratory,Elective,26,Male,6,0,25
+A0612,P0612,2025-11-25,2025-12-04,Respiratory,Emergency,32,Female,9,0,25
+A0570,P0570,2025-11-25,2025-12-13,Orthopaedics,Emergency,49,Male,18,0,30
+A0862,P0862,2025-11-26,2025-12-04,Respiratory,Emergency,80,Female,8,0,25
+A0733,P0733,2025-11-26,2025-12-05,Cardiology,Elective,40,Female,9,0,35
+A0413,P0413,2025-11-26,2025-12-03,Cardiology,Elective,46,Male,7,1,35
+A0675,P0675,2025-11-26,2025-12-05,Orthopaedics,Emergency,43,Female,9,0,30
+A0500,P0500,2025-11-26,2025-12-08,Orthopaedics,Emergency,47,Male,12,0,30
+A0695,P0695,2025-11-27,2025-11-29,Surgery,Emergency,62,Female,2,0,40
+A0572,P0572,2025-11-27,2025-12-05,Surgery,Transfer,49,Female,8,1,40
+A0887,P0887,2025-11-27,2025-12-04,General Medicine,Elective,54,Female,7,0,45
+A0228,P0228,2025-11-27,2025-12-05,Orthopaedics,Emergency,62,Male,8,0,30
+A0649,P0649,2025-11-28,2025-12-10,Respiratory,Elective,43,Female,12,0,25
+A0953,P0953,2025-11-28,2025-12-04,General Medicine,Emergency,27,Male,6,0,45
+A0289,P0289,2025-11-28,2025-12-19,Orthopaedics,Emergency,49,Female,21,0,30
+A0942,P0942,2025-11-28,2025-12-02,Surgery,Emergency,75,Male,4,0,40
+A0458,P0458,2025-11-28,2025-12-15,Orthopaedics,Emergency,76,Male,17,0,30
+A0878,P0878,2025-11-28,2025-12-01,General Medicine,Elective,73,Male,3,0,45
+A0791,P0791,2025-11-28,2025-12-04,General Medicine,Emergency,39,Male,6,0,45
+A0148,P0148,2025-11-28,2025-12-18,Orthopaedics,Transfer,61,Female,20,1,30
+A0631,P0631,2025-11-28,2025-12-06,Surgery,Elective,61,Male,8,0,40
+A0169,P0169,2025-11-28,2025-12-09,General Medicine,Emergency,64,Female,11,0,45
+A0782,P0782,2025-11-28,2025-12-06,Surgery,Emergency,43,Male,8,0,40
+A0233,P0233,2025-11-29,2025-12-03,Surgery,Emergency,33,Female,4,0,40
+A0097,P0097,2025-11-29,2025-11-30,General Medicine,Elective,44,Male,1,0,45
+A0713,P0713,2025-11-29,2025-12-03,Surgery,Elective,52,Male,4,0,40
+A0828,P0828,2025-11-30,2025-12-06,General Medicine,Emergency,95,Male,6,0,45
+A0620,P0620,2025-12-01,2025-12-12,Cardiology,Elective,41,Female,11,0,35
+A0918,P0918,2025-12-01,2025-12-07,Cardiology,Transfer,45,Male,6,0,35
+A0221,P0221,2025-12-01,2025-12-08,General Medicine,Emergency,30,Female,7,0,45
+A0744,P0744,2025-12-02,2025-12-14,Cardiology,Elective,68,Female,12,0,35
+A0397,P0397,2025-12-02,2025-12-05,Surgery,Elective,54,Male,3,0,40
+A0528,P0528,2025-12-02,2025-12-03,Surgery,Elective,44,Male,1,0,40
+A0054,P0054,2025-12-02,2025-12-04,Respiratory,Elective,22,Female,2,0,25
+A0908,P0908,2025-12-02,2025-12-08,Cardiology,Emergency,51,Female,6,0,35
+A0028,P0028,2025-12-03,2025-12-13,Cardiology,Elective,33,Female,10,0,35
+A0387,P0387,2025-12-04,2025-12-12,Respiratory,Emergency,58,Female,8,0,25
+A0165,P0165,2025-12-04,2025-12-23,Orthopaedics,Emergency,61,Male,19,0,30
+A0122,P0122,2025-12-04,2025-12-17,Respiratory,Emergency,55,Female,13,0,25
+A0389,P0389,2025-12-05,2025-12-12,Cardiology,Elective,51,Female,7,0,35
+A0543,P0543,2025-12-05,2025-12-15,Surgery,Emergency,65,Male,10,0,40
+A0770,P0770,2025-12-06,2025-12-19,Respiratory,Emergency,62,Female,13,1,25
+A0117,P0117,2025-12-07,2025-12-16,Surgery,Emergency,58,Female,9,0,40
+A0143,P0143,2025-12-07,2025-12-13,Surgery,Emergency,80,Female,6,0,40
+A0513,P0513,2025-12-07,2025-12-09,Cardiology,Elective,59,Female,2,0,35
+A0363,P0363,2025-12-07,2025-12-13,Cardiology,Emergency,79,Female,6,0,35
+A0677,P0677,2025-12-07,2025-12-08,Surgery,Emergency,62,Female,1,0,40
+A0731,P0731,2025-12-07,2025-12-18,General Medicine,Elective,71,Female,11,0,45
+A0837,P0837,2025-12-08,2025-12-15,Surgery,Emergency,95,Female,7,1,40
+A0668,P0668,2025-12-08,2025-12-15,Surgery,Emergency,48,Female,7,0,40
+A0670,P0670,2025-12-08,2025-12-10,General Medicine,Elective,77,Female,2,0,45
+A0814,P0814,2025-12-08,2025-12-17,Orthopaedics,Elective,74,Male,9,0,30
+A0599,P0599,2025-12-09,2025-12-13,Surgery,Elective,47,Male,4,0,40
+A0806,P0806,2025-12-09,2025-12-20,Cardiology,Emergency,72,Female,11,0,35
+A0589,P0589,2025-12-10,2025-12-17,Cardiology,Elective,59,Male,7,1,35
+A0579,P0579,2025-12-10,2025-12-14,Surgery,Elective,40,Male,4,0,40
+A0611,P0611,2025-12-10,2025-12-30,Orthopaedics,Transfer,51,Female,20,0,30
+A0542,P0542,2025-12-10,2025-12-31,Orthopaedics,Elective,46,Female,21,0,30
+A0840,P0840,2025-12-11,2025-12-18,Orthopaedics,Emergency,52,Female,7,0,30
+A0963,P0963,2025-12-11,2025-12-17,Cardiology,Elective,85,Male,6,0,35
+A0750,P0750,2025-12-11,2025-12-15,Surgery,Elective,50,Female,4,1,40
+A0388,P0388,2025-12-12,2025-12-17,Surgery,Elective,37,Male,5,0,40
+A0132,P0132,2025-12-12,2025-12-13,Surgery,Elective,32,Male,1,0,40
+A0824,P0824,2025-12-12,2025-12-18,Respiratory,Emergency,62,Male,6,0,25
+A0270,P0270,2025-12-12,2025-12-18,Cardiology,Emergency,58,Female,6,0,35
+A0872,P0872,2025-12-12,2025-12-22,Cardiology,Transfer,30,Male,10,0,35
+A0880,P0880,2025-12-12,2026-01-02,Orthopaedics,Elective,73,Female,21,0,30
+A0627,P0627,2025-12-13,2025-12-23,Surgery,Emergency,56,Female,10,0,40
+A0536,P0536,2025-12-13,2025-12-25,General Medicine,Elective,65,Female,12,0,45
+A0170,P0170,2025-12-13,2025-12-17,Surgery,Elective,77,Male,4,0,40
+A0974,P0974,2025-12-14,2025-12-17,Surgery,Emergency,59,Male,3,0,40
+A0690,P0690,2025-12-14,2025-12-16,Orthopaedics,Elective,60,Male,2,0,30
+A0555,P0555,2025-12-14,2025-12-26,Cardiology,Transfer,86,Male,12,0,35
+A0230,P0230,2025-12-14,2025-12-18,Cardiology,Elective,73,Male,4,0,35
+A0379,P0379,2025-12-16,2025-12-27,General Medicine,Elective,84,Male,11,1,45
+A0035,P0035,2025-12-16,2025-12-30,Orthopaedics,Emergency,51,Female,14,0,30
+A0039,P0039,2025-12-16,2025-12-27,General Medicine,Emergency,70,Male,11,0,45
+A0653,P0653,2025-12-16,2025-12-18,Respiratory,Emergency,74,Female,2,0,25
+A0803,P0803,2025-12-17,2025-12-18,Surgery,Transfer,60,Male,1,0,40
+A0755,P0755,2025-12-17,2025-12-31,Respiratory,Elective,42,Male,14,0,25
+A0376,P0376,2025-12-17,2025-12-24,Cardiology,Emergency,59,Female,7,1,35
+A0617,P0617,2025-12-18,2025-12-26,Respiratory,Elective,57,Female,8,0,25
+A0260,P0260,2025-12-18,2025-12-20,Orthopaedics,Elective,33,Female,2,0,30
+A0046,P0046,2025-12-18,2025-12-25,Surgery,Elective,66,Female,7,0,40
+A0768,P0768,2025-12-18,2025-12-26,Cardiology,Emergency,68,Female,8,1,35
+A0520,P0520,2025-12-19,2025-12-24,Surgery,Elective,66,Female,5,0,40
+A0173,P0173,2025-12-19,2025-12-25,General Medicine,Emergency,60,Female,6,0,45
+A0956,P0956,2025-12-19,2025-12-28,Surgery,Emergency,82,Male,9,0,40
+A0262,P0262,2025-12-20,2025-12-23,Surgery,Elective,32,Female,3,0,40
+A0218,P0218,2025-12-20,2025-12-30,Cardiology,Transfer,64,Female,10,1,35

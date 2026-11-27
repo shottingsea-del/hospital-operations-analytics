@@ -1,0 +1,36 @@
+HOSPITAL OPERATIONS & RESOURCE UTILISATION ANALYTICS
+EXPLORATORY DATA ANALYSIS - KEY FINDINGS
+
+IMPORTANT METHODOLOGICAL NOTE:
+This analysis uses synthetic hospital data. Findings are illustrative and should not be interpreted as actual hospital performance.
+
+1. Admissions by Department
+Surgery recorded the highest number of admissions (257), representing 25.7% of all records.
+
+2. Average Length of Stay by Department
+Orthopaedics had the longest average stay (12.86 days), while Surgery had the shortest (6.70 days).
+
+3. Admission Type Distribution
+Emergency was the most common admission type, accounting for 47.0% of all admissions.
+
+4. Overall Age Distribution
+The 50-64 age group had the highest number of admissions (320), representing 32.0% of all records.
+
+5. Age Distribution by Department
+The most common age group in each department was: Cardiology: 50-64; General Medicine: 50-64; Orthopaedics: 50-64; Respiratory: 50-64; Surgery: 50-64.
+
+6. Age Group Percentage by Department
+Surgery had the highest proportion of patients aged 80-95 (10.51%).
+
+7. Simulated Readmission Rate
+General Medicine had the highest simulated readmission rate (15.52%). This is based on artificially generated outcomes, not actual hospital readmission records.
+
+8. Length of Stay by Department and Age Group
+Orthopaedics, age group 80-95, had the highest average length of stay (16.00 days), based on 12 admission records.
+
+9. Admission Types by Department - Counts
+Across all departments, there were 470 Emergency, 423 Elective and 107 Transfer admissions.
+
+10. Admission Type Composition by Department
+Highest Emergency proportion: General Medicine (65.95%). Highest Elective proportion: Surgery (64.59%). Highest Transfer proportion: Cardiology (18.81%).
+
